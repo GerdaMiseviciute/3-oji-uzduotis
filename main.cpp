@@ -159,9 +159,13 @@ int main()
             vector<Studentas> studentai;
             dar_vienas_testas(studentai, 100000);
             dar_vienas_testas(studentai, 1000000);
+            exit(0);
         }
         case 8:
+        {
             testuoti();
+            exit(0);
+        }
         case 9:
             exit(0);
     }
