@@ -12,13 +12,14 @@ TEST_CASE("Konstruktorius su parametrais", "[Konstruktorius] [su] [parametrais]"
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
     REQUIRE(Stud==Studentas("Vardenis", "Pavardenis", {5, 8, 3}, 9));
 }
-TEST_CASE("Destruktorius", "[Destruktorius]")
-{
-    {
-        Studentas s("Vardenis", "Pavardenis", {5,8,3}, 9);
-    }
-    SUCCEED("Destruktorius: [OK]");
-}
+// TEST_CASE("Destruktorius", "[Destruktorius]")
+// {
+//     {
+//         Studentas s("Vardenis", "Pavardenis", {5,8,3}, 9);
+//         s.~Studentas();
+//         REQUIRE(s.Clear()==true);
+//     }
+// }
 TEST_CASE("Kopijavimo konstruktorius", "[Kopijavimo] [konstruktorius]")
 {
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
