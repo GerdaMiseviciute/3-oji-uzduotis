@@ -307,6 +307,30 @@ class Vector
             if(_size>0)
                 _size--;
         }
+        void reserve(size_t new_capacity)
+        {
+            if(new_capacity<=_capacity)
+                return;
+            T* new_data=new T[new_capacity];
+            for(size_t i=0; i<_size; i++)
+            {
+                new_data[i]=data[i];
+            }
+            delete [] data;
+            data=new_data;
+            _capacity=new_capacity;
+        }
+        void resize(size_t new_size, const T& value=0)
+        {
+            if(new_size>_capacity)
+                reserve(new_size);
+            if(new_size>_size)
+            {
+                for(size_t i=_size; i<new_size; i++)
+                    data[i]=value;
+            }
+            _size=new_size;
+        }
         T& front()
         {
             return data[0];
@@ -384,7 +408,7 @@ class Vector
         }
         Vector(const Vector& v) : _size{v._size}, _capacity{v._capacity}, data{new T[v._size]}
         {
-            for(int i=0; i<_size; i++)
+            for(size_t i=0; i<_size; i++)
             {
                 data[i]=v.data[i];
             }
@@ -394,7 +418,7 @@ class Vector
             if(&v == this)
                 return *this;
             T* p=new T[v._capacity];
-            for(int i=0; i<_size; i++)
+            for(size_t i=0; i<_size; i++)
                 p[i]=v.data[i];
             delete [] data;
             data=p;
