@@ -253,4 +253,18 @@ class Studentas : public Zmogus
             return (getVardas().empty()) && (getPavarde().empty()) && (pazymiai.empty()) && (egzaminas==0) && (galutinis==0) && (galutinis_mediana==0);
         }
 };
+template <typename T>
+class Vector
+{
+    private:
+        T* data;
+        size_t _size;
+        size_t _capacity;
+    public:
+        Vector() : data(nullptr), _size(0), _capacity(0) {}
+        ~Vector()
+        {
+            delete [] data;
+        }
+};
 #endif
