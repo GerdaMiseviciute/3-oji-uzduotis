@@ -291,6 +291,8 @@ class Vector
         ~Vector()
         {
             delete [] data;
+            _size=0;
+            _capacity=0;
         }
         void push_back(const T& value)
         {
@@ -305,7 +307,10 @@ class Vector
         void pop_back()
         {
             if(_size>0)
+            {
                 _size--;
+                std::destroy_at(data + _size);
+            }
         }
         void reserve(size_t new_capacity)
         {
@@ -331,6 +336,12 @@ class Vector
             }
             _size=new_size;
         }
+        void clear()
+        {
+            size_t n=_size;
+            for(size_t i=0; i<n; i++)
+                pop_back();
+        }
         T& front()
         {
             return data[0];
@@ -349,7 +360,7 @@ class Vector
         }
         size_t size() const { return _size; }
         size_t capacity() const { return _capacity; }
-        bool empty() { return _size==0; }
+        bool empty() const { return _size==0; }
         T& operator[](size_t index)
         {
             try
