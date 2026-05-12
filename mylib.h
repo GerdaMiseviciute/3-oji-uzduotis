@@ -261,8 +261,9 @@ class Vector
         size_t _size;
         size_t _capacity;
 
-        void resize(size_t new_capacity)
+        void resize()
         {
+            size_t new_capacity=(_capacity==0) ? 1 : _capacity*2;
             T* new_data=new T[new_capacity];
             for(int i=0; i<_size; i++)
             {
@@ -273,12 +274,7 @@ class Vector
             _capacity=new_capacity;
         }
     public:
-        Vector()
-        {
-            _size=0;
-            _capacity=0;
-            data = new T[_size]; 
-        }
+        Vector() : _size{0}, _capacity{0}, data{nullptr} {}
         Vector(int s)
         {
             _size=s;
@@ -301,7 +297,7 @@ class Vector
             if(_size==_capacity)
             {
                 size_t new_capacity=(_capacity==0) ? 1 : _capacity*2;
-                resize(new_capacity);
+                resize();
             }
             data[_size]=value;
             _size++;
@@ -311,19 +307,79 @@ class Vector
             if(_size>0)
                 _size--;
         }
+        T& front()
+        {
+            return data[0];
+        }
+        const T& front() const
+        {
+            return data[0];
+        }
+        T& back()
+        {
+            return data[_size-1];
+        }
+        const T& back() const
+        {
+            return data[_size-1];
+        }
         size_t size() const { return _size; }
         size_t capacity() const { return _capacity; }
         bool empty() { return _size==0; }
         T& operator[](size_t index)
         {
-            if(index>=_size || index<0)
-                throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            try
+            {    
+                if(index>=_size || index<0)
+                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            }
+            catch (const std::out_of_range& e)
+            {
+                cout << e.what();
+                exit(0);
+            }
             return data[index];
         }
         const T& operator[](size_t index) const
         {
-            if(index>=_size || index<0)
-                throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            try
+            {    
+                if(index>=_size || index<0)
+                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            }
+            catch (const std::out_of_range& e)
+            {
+                cout << e.what();
+                exit(0);
+            }
+            return data[index];
+        }
+        T& at(size_t index)
+        {
+            try
+            {    
+                if(index>=_size || index<0)
+                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            }
+            catch (const std::out_of_range& e)
+            {
+                cout << e.what();
+                exit(0);
+            }
+            return data[index];
+        }
+        const T& at(size_t index) const
+        {
+            try
+            {    
+                if(index>=_size || index<0)
+                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            }
+            catch (const std::out_of_range& e)
+            {
+                cout << e.what();
+                exit(0);
+            }
             return data[index];
         }
         Vector(const Vector& v) : _size{v._size}, _capacity{v._capacity}, data{new T[v._size]}
@@ -346,7 +402,7 @@ class Vector
             _capacity=v._capacity;
             return *this;
         }
-        Vector(const Vector&& v) : _size{v._size}, _capacity{v.capacity}, data{v.data}
+        Vector(Vector&& v) : _size{v._size}, _capacity{v.capacity}, data{v.data}
         {
             v.data=nullptr;
             v._size=0;
