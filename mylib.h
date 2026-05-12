@@ -325,7 +325,7 @@ class Vector
             data=new_data;
             _capacity=new_capacity;
         }
-        void resize(size_t new_size, const T& value=0)
+        void resize(size_t new_size, const T& value=T())
         {
             if(new_size>_capacity)
                 reserve(new_size);
@@ -334,6 +334,11 @@ class Vector
                 for(size_t i=_size; i<new_size; i++)
                     data[i]=value;
             }
+            else if(new_size<_size)
+            {
+                for(size_t i=new_size; i<_size; i++)
+                    std::destroy_at(data + i);
+            }
             _size=new_size;
         }
         void clear()
@@ -341,6 +346,17 @@ class Vector
             size_t n=_size;
             for(size_t i=0; i<n; i++)
                 pop_back();
+        }
+        void shrink_to_fit()
+        {
+            if(_size==_capacity)
+                return;
+            T* new_data=new T[_size];
+            for(size_t i=0; i<_size; i++)
+                new_data[i]=data[i];
+            delete [] data;
+            data=new_data;
+            _capacity=_size;
         }
         T& front()
         {
@@ -437,7 +453,7 @@ class Vector
             _capacity=v._capacity;
             return *this;
         }
-        Vector(Vector&& v) : _size{v._size}, _capacity{v.capacity}, data{v.data}
+        Vector(Vector&& v) : _size{v._size}, _capacity{v._capacity}, data{v.data}
         {
             v.data=nullptr;
             v._size=0;
