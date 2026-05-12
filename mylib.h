@@ -296,11 +296,11 @@ class Vector
         {
             delete [] data;
         }
-        void push_back(const T* value)
+        void push_back(const T& value)
         {
             if(_size==_capacity)
             {
-                size_t new_capacity=(_capacity==0) ? 1 : _capacity*2
+                size_t new_capacity=(_capacity==0) ? 1 : _capacity*2;
                 resize(new_capacity);
             }
             data[_size]=value;
@@ -314,5 +314,17 @@ class Vector
         size_t size() const { return _size; }
         size_t capacity() const { return _capacity; }
         bool empty() { return _size==0; }
+        T& operator[](size_t index)
+        {
+            if(index>=_size || index<0)
+                throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            return data[index];
+        }
+        const T& operator[](size_t index) const
+        {
+            if(index>=_size || index<0)
+                throw std::out_of_range("Indeksas uz vektoriaus ribu");
+            return data[index];
+        }
 };
 #endif
