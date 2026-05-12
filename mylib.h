@@ -326,5 +326,25 @@ class Vector
                 throw std::out_of_range("Indeksas uz vektoriaus ribu");
             return data[index];
         }
+        Vector(const Vector& v) : _size(v._size), _capacity(v._capacity), data(new T[v._size])
+        {
+            for(int i=0; i<_size; i++)
+            {
+                data[i]=v.data[i];
+            }
+        }
+        Vector& operator=(Vector & v)
+        {
+            if(&v == this)
+                return *this;
+            T* p=new T[v._size];
+            for(int i=0; i<_size; i++)
+                p[i]=v.data[i];
+            delete [] data;
+            data=p;
+            _size=v._size;
+            _capacity=v._size;
+            return *this;
+        }
 };
 #endif
