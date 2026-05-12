@@ -273,7 +273,25 @@ class Vector
             _capacity=new_capacity;
         }
     public:
-        Vector() : data(nullptr), _size(0), _capacity(0) {}
+        Vector()
+        {
+            _size=0;
+            _capacity=0;
+            data = new T[_size]; 
+        }
+        Vector(int s)
+        {
+            _size=s;
+            _capacity=s;
+            data=new T[s];
+        }
+        Vector(int s, T val)
+        {
+            _size=s;
+            _capacity=s;
+            data=new T[s];
+            std::fill_n(data, s, val);
+        }
         ~Vector()
         {
             delete [] data;
@@ -293,5 +311,8 @@ class Vector
             if(_size>0)
                 _size--;
         }
+        size_t size() const { return _size; }
+        size_t capacity() const { return _capacity; }
+        bool empty() { return _size==0; }
 };
 #endif
