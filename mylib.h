@@ -358,6 +358,31 @@ class Vector
             data=new_data;
             _capacity=_size;
         }
+        void insert(T* pos, const T& value)
+        {
+            size_t index = pos - data;
+            if(_size==_capacity)
+                resize();
+            pos = data + index;
+            for(T* p=data+_size; p>pos; --p)
+                *p=*(p-1);
+            *pos=value;
+            _size++;
+        } 
+        void insert(T* pos, int count, const T& value)
+        {
+            size_t index = pos - data;
+            if(_size+count>_capacity)
+                reserve(_size+count);
+            pos = data + index;
+            for(T* p=data+_size+count-1; p>pos; --p)
+                *p=*(p-count);
+            for(T* p=pos; p<pos+count; p++)
+            {
+                *p=value;
+                _size++;
+            }
+        }
         T& front()
         {
             return data[0];
@@ -374,6 +399,12 @@ class Vector
         {
             return data[_size-1];
         }
+        T* begin() { return data; }
+        const T* begin() const { return data; }
+        const T* cbegin() const { return data; }
+        T* end() { return data+_size; }
+        const T* end() const { return data+_size; }
+        const T* cend() const { return data+_size; }
         size_t size() const { return _size; }
         size_t capacity() const { return _capacity; }
         bool empty() const { return _size==0; }
