@@ -490,6 +490,21 @@ class Vector
             }
             
         }
+        void assign(size_t count, const T& value)
+        {
+            clear();
+            if(count>_capacity)
+            {
+                delete [] data;
+                _capacity=count;
+                data=new T[_capacity];
+            }
+            for(size_t i=0; i<count; i++)
+            {
+                data[i]=value;
+            }
+            _size=count;
+        }
         T& front()
         {
             return data[0];
@@ -512,8 +527,13 @@ class Vector
         T* end() { return data+_size; }
         const T* end() const { return data+_size; }
         const T* cend() const { return data+_size; }
+        T* rbegin() { return data+_size-1; }
+        const T* rbegin() const { return data+_size-1; }
+        T* rend() { return data-1; }
+        const T* rend() const { return data-1; }
         size_t size() const { return _size; }
         size_t capacity() const { return _capacity; }
+        size_t max_size() const { return std::numeric_limits<size_t>::max() / sizeof(T); }
         bool empty() const { return _size==0; }
         bool operator==(const Vector &A) const
         {
