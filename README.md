@@ -111,7 +111,8 @@ Realizuoti pilnai veikiantys Unit (Catch) testai
 
 2.
 
-**Vector** klasės funkcijų aprašymai:
+## **Vector** klasės funkcijų aprašymai: ##
+
 1. **pop_back()** - pašalina paskutinį elementą iš vektoriaus. Jei *_size > 0*, tiesiog sumažiname *_size* vienetu. Jei vektorius jau tuščias, grąžinama klaidą *std::out_of_range*.
 2. **erase(T* pos)** - pašalina elementą pagal rodyklę (pos):
 - patikrina, ar pos yra vektoriaus ribose (data <= pos < data + _size) ir ar vektorius netuščias
@@ -132,7 +133,9 @@ Realizuoti pilnai veikiantys Unit (Catch) testai
 - Jei indeksas už ribų (index >= _size) - klaida
 - Kitu atveju grąžina nuorodą į elementą (T&), todėl galima elementą skaityti *(v[1])* ir keisti *(v[1] = 5)*
 
-Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti **std::vector** ir **Vector** tipo konteineriai su 10000, 100000, 1000000, 10000000 ir 100000000 elementų.
+## std::vector ir Vector klasės objektų užpildymo spartos analizė ir atminties perskirstymo palyginimas ##
+
+Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti **std::vector** ir **Vector** tipo konteineriai su failais, kuriuose buvo 10000, 100000, 1000000, 10000000 ir 100000000 elementų.
 
 | Failų dydžiai | vector | Nuosava Vector klasė |
 | -------- | -------- | -------- |
@@ -143,6 +146,10 @@ Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekund�
 | 100000000 | 0,368765333 | 0,409501667 |
 
 Užpildant 100000000 elementų vektorių, tiek **std::vector**, tiek **Vector** atmintį perskirstė 27 kartus.
+
+## std::vector ir Vector klasės objektų funkcijų spartos analizė ##
+
+Kiekvienai lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti **std::vector** ir **Vector** tipo konteineriai.
 
 **std::vector analizė**
 
@@ -163,3 +170,5 @@ Užpildant 100000000 elementų vektorių, tiek **std::vector**, tiek **Vector** 
 | Skirstymas į 2 kategorijas | 0,016863033 | 0,185901333 | 1,356126667 |
 | Spausdinimas | 0,220026 | 2,772513333 | 23,42366667 |
 | Iš viso | 0,608370667 | 8,20978 | 65,138 |
+
+Kaip matome, nuosava klasė **Vector** dažniau veikdavo greičiau negu **std::vector**.
