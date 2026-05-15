@@ -5,6 +5,7 @@
 Kiekvienai lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti **vector** tipo konteineriai, atlikti tyrimai su skirtingomis optimizavimo vėliavėlėmis - **o1**, **o2** ir **o3**
 
 **Klasių analizė**
+
 | Failų dydžiai | 100000 dydžio failas | 1000000 dydžio failas |
 | -------- | -------- | -------- |
 | Failo nuskaitymas | 0,178971333 | 1,711526667 |
@@ -114,10 +115,30 @@ Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekund�
 
 | Failų dydžiai | vector | Nuosava Vector klasė |
 | -------- | -------- | -------- |
-| 10000 | 8,51667e-05 | 8,44667e-05 |
-| 100000 | 0,000546067 | 0,000375267 |
-| 1000000 | 0,003318633 | 0,0034509 |
-| 10000000 | 0,047739667 | 0,044714667 |
-| 100000000 | 0,342883333 | 0,406557333 |
+| 10000 | 0,0001042 | 6,81333E-05 |
+| 100000 | 0,0004541 | 0,0004279 |
+| 1000000 | 0,003626267 | 0,0032637 |
+| 10000000 | 0,043559767 | 0,043039633 |
+| 100000000 | 0,368765333 | 0,409501667 |
 
 Užpildant 100000000 elementų vektorių, tiek **std::vector**, tiek **Vector** atmintį perskirstė 27 kartus.
+
+**std::vector analizė**
+
+| Failų dydžiai | 100000 dydžio failas | 1000000 dydžio failas | 10000000 dydžio failas |
+| -------- | -------- | -------- | -------- |
+| Failo nuskaitymas | 0,234228667 | 3,44333 | 19,3182 |
+| Rikiavimas | 0,127980667 | 1,722416667 | 21,453 |
+| Skirstymas į 2 kategorijas | 0,019669367 | 0,213469 | 1,47654 |
+| Spausdinimas | 0,310449333 | 2,115636667 | 29,9362 |
+| Iš viso | 0,694103 | 7,495836667 | 72,1852 |
+
+**Vector analizė**
+
+| Failų dydžiai | 100000 dydžio failas | 1000000 dydžio failas | 10000000 dydžio failas |
+| -------- | -------- | -------- | -------- |
+| Failo nuskaitymas | 0,247238 | 3,25985 | 18,28723333 |
+| Rikiavimas | 0,122469667 | 1,99058 | 22,06856667 |
+| Skirstymas į 2 kategorijas | 0,016863033 | 0,185901333 | 1,356126667 |
+| Spausdinimas | 0,220026 | 2,772513333 | 23,42366667 |
+| Iš viso | 0,608370667 | 8,20978 | 65,138 |
