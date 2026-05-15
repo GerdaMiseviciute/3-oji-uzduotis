@@ -111,6 +111,27 @@ Realizuoti pilnai veikiantys Unit (Catch) testai
 
 2.
 
+**Vector** klasės funkcijų aprašymai:
+1. **pop_back()** - pašalina paskutinį elementą iš vektoriaus. Jei *_size > 0*, tiesiog sumažiname *_size* vienetu. Jei vektorius jau tuščias, grąžinama klaidą *std::out_of_range*.
+2. **erase(T* pos)** - pašalina elementą pagal rodyklę (pos):
+- patikrina, ar pos yra vektoriaus ribose (data <= pos < data + _size) ir ar vektorius netuščias
+- Apskaičiuoja indeksą: index = pos - data
+- Perstumia visus elementus po to indekso vienu į kairę
+- Sumažina _size
+3. **assign(T* first, T* last)** - priskiria vektoriui naujus duomenis iš intervalo [first, last):
+- Suskaičiuoja, kiek elementų bus (count)
+- Išvalo senus duomenis (clear())
+- Jei reikia daugiau vietos nei turima *_capacity* - atlaisvina seną atmintį ir sukuria naują masyvą
+- Nukopijuoja elementus iš intervalo į *data*
+- Atnaujina *_size*
+4. **operator==** - palygina du vektorius:
+- Jei dydžiai skiriasi - *false*
+- Jei bent vienas elementas skiriasi - *false*
+- Jei visi elementai vienodi - *true*
+5. **operator[](size_t index)** - leidžia pasiekti elementą pagal indeksą (kaip masyve):
+- Jei indeksas už ribų (index >= _size) - klaida
+- Kitu atveju grąžina nuorodą į elementą (T&), todėl galima elementą skaityti *(v[1])* ir keisti *(v[1] = 5)*
+
 Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti **std::vector** ir **Vector** tipo konteineriai su 10000, 100000, 1000000, 10000000 ir 100000000 elementų.
 
 | Failų dydžiai | vector | Nuosava Vector klasė |
