@@ -71,6 +71,29 @@ bool maz_gal_vid(Studentas& A, Studentas& B)
 {
     return A.Galutinis()>B.Galutinis();
 }
+void rikiuoti(vector<Studentas>&studentai, char tvarka, string b)
+{
+    if(tvarka=='d')
+    {
+        if(b=="var")
+            sort(studentai.begin(), studentai.end(), did_var);
+        else if(b=="pav")
+            sort(studentai.begin(), studentai.end(), did_pav);
+        else if(b=="gal_med")
+            sort(studentai.begin(), studentai.end(), did_gal_med);
+        else sort(studentai.begin(), studentai.end(), did_gal_vid);
+    }
+    else
+    {
+        if(b=="var")
+            sort(studentai.begin(), studentai.end(), maz_var);
+        else if(b=="pav")
+            sort(studentai.begin(), studentai.end(), maz_pav);
+        else if(b=="gal_med")
+            sort(studentai.begin(), studentai.end(), maz_gal_med);
+        else sort(studentai.begin(), studentai.end(), maz_gal_vid);
+    }
+}
 void rikiuoti(Vector<Studentas>&studentai, char tvarka, string b)
 {
     if(tvarka=='d')
@@ -263,4 +286,26 @@ void spartos_analize(unsigned int n)
     end = high_resolution_clock::now();
     laikas=end-start;
     cout<<n<<" dydzio faila nuosavai Vector klasei uzpildyti uztruko "<<laikas.count()<<" s"<<endl<<endl;
+}
+void atminties_perskirstymai()
+{
+    unsigned int n=100000000;
+    unsigned int vector_kartai=0, Vector_kartai=0;
+    vector<int> v1;
+    for(unsigned int i=0; i<n; i++)
+    {
+        v1.push_back(i);
+        if(v1.size()==v1.capacity())
+            vector_kartai++;
+    }
+
+    Vector<int> v2;
+    for(unsigned int i=0; i<n; i++)
+    {
+        v2.push_back(i);
+        if(v2.size()==v2.capacity())
+            Vector_kartai++;
+    }
+    cout<<"std::vector "<<n<<" elementu klasei uzpildyti reikejo "<<vector_kartai<<" atminties perskirstymu"<<endl;
+    cout<<"Vector "<<n<<" elementu klasei uzpildyti reikejo "<<Vector_kartai<<" atminties perskirstymu"<<endl;
 }

@@ -109,7 +109,9 @@ Realizuoti pilnai veikiantys Unit (Catch) testai
 ## V3.0 versija
 
 2.
- 
+
+Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti **std::vector** ir **Vector** tipo konteineriai su 10000, 100000, 1000000, 10000000 ir 100000000 elementų.
+
 | Failų dydžiai | vector | Nuosava Vector klasė |
 | -------- | -------- | -------- |
 | 10000 | 8,51667e-05 | 8,44667e-05 |
@@ -117,3 +119,5 @@ Realizuoti pilnai veikiantys Unit (Catch) testai
 | 1000000 | 0,003318633 | 0,0034509 |
 | 10000000 | 0,047739667 | 0,044714667 |
 | 100000000 | 0,342883333 | 0,406557333 |
+
+Užpildant 100000000 elementų vektorių, tiek **std::vector**, tiek **Vector** atmintį perskirstė 27 kartus.

@@ -27,17 +27,18 @@ int main()
     cout<<"5. Programos testavimas 2 (generuotu failu apdorojimas)"<<endl;
     cout<<"6. Programos testavimas 3 (strategiju lyginimas)"<<endl;
     cout<<"7. Greiciausios strategijos spartos analize su skirtingais optimizavimo flag'ais"<<endl;
-    cout<<"8. Testuoti vector ir Vector uzpildymo sparta"<<endl;
-    cout<<"9. Testuoti Studento konstruktoriu, kopijavimo, perkelimo metodus"<<endl;
-    cout<<"10. Testuoti nuosavos Vector klases funkcijas"<<endl;
-    cout<<"11. Baigti darba"<<endl;
+    cout<<"8. Testuoti vector ir Vector uzpildymo sparta ir lyginti atminties perskistymo skaiciu"<<endl;
+    cout<<"9. Std::vector ir Vector operaciju spartos analize"<<endl;
+    cout<<"10. Testuoti Studento konstruktoriu, kopijavimo, perkelimo metodus ir kitas operacijas"<<endl;
+    cout<<"11. Testuoti nuosavos Vector klases funkcijas"<<endl;
+    cout<<"12. Baigti darba"<<endl;
     while(true)
     {
         try
         {
             cin>>choice;
-            if(cin.fail() || choice<1 || choice>11)
-                throw std::runtime_error("Iveskite skaiciu 1-11: ");
+            if(cin.fail() || choice<1 || choice>12)
+                throw std::runtime_error("Iveskite skaiciu 1-12: ");
 
             cin.ignore(1000, '\n');
             break;
@@ -185,19 +186,44 @@ int main()
             spartos_analize(1000000);
             spartos_analize(10000000);
             spartos_analize(100000000);
+            atminties_perskirstymai();
             exit(0);
         }
         case 9:
         {
-            testuoti();
+            Vector<Studentas> studentai;
+            vector<Studentas> studentai1;
+            cout<<endl<<"100000 irasu failai:"<<endl;
+            cout<<"--std::vector--"<<endl;
+            dar_vienas_testas(studentai, 100000);
+            cout<<"--Vector--"<<endl;
+            dar_vienas_testas(studentai1, 100000);
+
+            cout<<endl<<"1000000 irasu failai:"<<endl;
+            cout<<"--std::vector--"<<endl;
+            dar_vienas_testas(studentai, 1000000);
+            cout<<"--Vector--"<<endl;
+            dar_vienas_testas(studentai1, 1000000);
+
+            cout<<endl<<"10000000 irasu failai:"<<endl;
+            cout<<"--std::vector--"<<endl;
+            dar_vienas_testas(studentai, 10000000);
+            cout<<"--Vector--"<<endl;
+            dar_vienas_testas(studentai1, 10000000);
             exit(0);
         }
         case 10:
         {
-            testuoti_vektoriu();
+            testuoti();
             exit(0);
         }
         case 11:
+        {
+            testuoti_vektoriu();
+            exit(0);
+        }
+        
+        case 12:
             exit(0);
     }
 
