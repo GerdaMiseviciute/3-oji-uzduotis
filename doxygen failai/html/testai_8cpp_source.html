@@ -48,95 +48,86 @@
 </div><!--header-->
 <div class="contents">
 <a href="testai_8cpp.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a34b4c3eca7342fbc4cba090d02139902">    2</a></span><span class="preprocessor">#define CATCH_CONFIG_RUNNER</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;catch.hpp&quot;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="mylib_8h.html">mylib.h</a>&quot;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">    5</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Default konstruktorius&quot;</span>, <span class="stringliteral">&quot;[Default] [konstruktorius]&quot;</span>)</div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>{</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud;</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    REQUIRE(stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardas&quot;</span>, <span class="stringliteral">&quot;Pavarde&quot;</span>, { }, 0));</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>}</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a925ad31cbdc77b0c736f0f076a2d2067">   10</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Konstruktorius su parametrais&quot;</span>, <span class="stringliteral">&quot;[Konstruktorius] [su] [parametrais]&quot;</span>)</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    REQUIRE(Stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9));</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>}</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// TEST_CASE(&quot;Destruktorius&quot;, &quot;[Destruktorius]&quot;)</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// {</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">//     {</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">//         Studentas s(&quot;Vardenis&quot;, &quot;Pavardenis&quot;, {5,8,3}, 9);</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">//         s.~Studentas();</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">//         REQUIRE(s.Clear()==true);</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">//     }</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment">// }</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a77257a23bf703f68d79438fbb45ca33e">   23</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Kopijavimo konstruktorius&quot;</span>, <span class="stringliteral">&quot;[Kopijavimo] [konstruktorius]&quot;</span>)</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>{</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud(Stud);</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    REQUIRE(stud==Stud);</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a10199f43880f9745fe9a50d76e17ef3d">   29</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Kopijavimo priskyrimas&quot;</span>, <span class="stringliteral">&quot;[Kopijavimo] [priskyrimas]&quot;</span>)</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud;</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    stud=Stud;</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    REQUIRE(stud==Stud);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>}</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a7b00dd601dbeb0624018cd20753a85f1">   36</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Move konstruktorius&quot;</span>, <span class="stringliteral">&quot;[Move] [konstruktorius]&quot;</span>)</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>{</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud(std::move(Stud));</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    REQUIRE(stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9));</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    REQUIRE(Stud.Clear()==<span class="keyword">true</span>);</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>}</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="testai_8cpp.html#ae22287c4f5f82fb5b8a431f141bd593a">   43</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Move priskyrimas&quot;</span>, <span class="stringliteral">&quot;[Move] [priskyrimas]&quot;</span>)</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>{</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    stud=std::move(Stud);</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    REQUIRE(stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9));</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    REQUIRE(Stud.Clear()==<span class="keyword">true</span>);</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="testai_8cpp.html#ac143777db9e77779b54254f18de129e7">   51</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Ivesties metodas&quot;</span>, <span class="stringliteral">&quot;[Ivesties] [metodas]&quot;</span>)</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>{</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    std::istringstream in(<span class="stringliteral">&quot;Jonas Jonaitis 10 9 8 7&quot;</span>);</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> s;</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    in &gt;&gt; s;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    REQUIRE(s.<a class="code hl_function" href="class_zmogus.html#aaea44664c236e2fadf022f3821862499">getVardas</a>()==<span class="stringliteral">&quot;Jonas&quot;</span>);</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    REQUIRE(s.<a class="code hl_function" href="class_zmogus.html#a11ee9ac120fbb7d6a4e1f4da3a602b63">getPavarde</a>()==<span class="stringliteral">&quot;Jonaitis&quot;</span>);</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    REQUIRE(s.<a class="code hl_function" href="class_studentas.html#abe38c118e8e899b4de681f1d12adceab">getEgzaminas</a>()==7);</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>}</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a9bd8fbf3f140396b7a1a029191bea6bb">   60</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Isvesties metodas&quot;</span>, <span class="stringliteral">&quot;[Isvesties] [metodas]&quot;</span>)</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>{</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> s1(<span class="stringliteral">&quot;Jonas&quot;</span>, <span class="stringliteral">&quot;Jonaitis&quot;</span>, {10, 9, 8}, 7);</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    std::ostringstream out;</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    out &lt;&lt; s1;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    REQUIRE(out.str().find(<span class="stringliteral">&quot;Jonas&quot;</span>) != string::npos);</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    REQUIRE(out.str().find(<span class="stringliteral">&quot;Jonaitis&quot;</span>) != string::npos);</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>}</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a0e5e7907776f14648b6832d15253a077">   68</a></span><a class="code hl_function" href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a>(<span class="stringliteral">&quot;Getteriai&quot;</span>, <span class="stringliteral">&quot;[Getteriai]&quot;</span>)</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>{</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    REQUIRE(Stud.getVardas()==<span class="stringliteral">&quot;Vardenis&quot;</span>);</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    REQUIRE(Stud.getPavarde()==<span class="stringliteral">&quot;Pavardenis&quot;</span>);</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    REQUIRE(Stud.getEgzaminas()==9);</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    REQUIRE(Stud.getGalutinis()==Stud.Galutinis());</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    REQUIRE(Stud.getGalutinis_mediana()==Stud.Galutinis_mediana());</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>}</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="funkcijos_8h.html#a7ee800c1ba8857d8bd3d4616315d96d9">   78</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="testai_8cpp.html#a7ee800c1ba8857d8bd3d4616315d96d9">testuoti</a>()</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>{</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordtype">int</span> argc=1;</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keywordtype">char</span>* argv[]={(<span class="keywordtype">char</span>*)<span class="stringliteral">&quot;testai&quot;</span>};</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    Catch::Session().run(argc, argv);</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>}</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;catch.hpp&quot;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;<a class="code" href="mylib_8h.html">mylib.h</a>&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">    4</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento default konstruktorius&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span>{</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>    REQUIRE(stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardas&quot;</span>, <span class="stringliteral">&quot;Pavarde&quot;</span>, { }, 0));</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>}</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a8a8c5b339adbac8f0c836b2cc7e1c7ed">    9</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento konstruktorius su parametrais&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>{</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    REQUIRE(Stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9));</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>}</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// TEST_CASE(&quot;Destruktorius&quot;, &quot;[Destruktorius]&quot;)</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// {</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">//     {</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">//         Studentas s(&quot;Vardenis&quot;, &quot;Pavardenis&quot;, {5,8,3}, 9);</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">//         s.~Studentas();</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">//         REQUIRE(s.Clear()==true);</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">//     }</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">// }</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a6266a2b03787b8e4cb99fe63dd844b8a">   22</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento kopijavimo konstruktorius&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>{</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud(Stud);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    REQUIRE(stud==Stud);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>}</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a017e3f2eb82e3a00c5a836f60aa12b2c">   28</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento kopijavimo priskyrimas&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>{</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    stud=Stud;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    REQUIRE(stud==Stud);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>}</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="testai_8cpp.html#ad3ae65814256bb9078bca1f51c6226ef">   35</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento move konstruktorius&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>{</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud(std::move(Stud));</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    REQUIRE(stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9));</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    REQUIRE(Stud.Clear()==<span class="keyword">true</span>);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>}</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a98ed1ead9ccf51f37111a9518682e9fd">   42</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento move priskyrimas&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>{</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> stud;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    stud=std::move(Stud);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    REQUIRE(stud==<a class="code hl_class" href="class_studentas.html">Studentas</a>(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9));</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    REQUIRE(Stud.Clear()==<span class="keyword">true</span>);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>}</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="testai_8cpp.html#ab6e0f06368833dd84386bc2ae6c71ffd">   50</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento ivesties metodas&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>{</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    std::istringstream in(<span class="stringliteral">&quot;Jonas Jonaitis 10 9 8 7&quot;</span>);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> s;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    in &gt;&gt; s;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    REQUIRE(s.<a class="code hl_function" href="class_zmogus.html#aaea44664c236e2fadf022f3821862499">getVardas</a>()==<span class="stringliteral">&quot;Jonas&quot;</span>);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    REQUIRE(s.<a class="code hl_function" href="class_zmogus.html#a11ee9ac120fbb7d6a4e1f4da3a602b63">getPavarde</a>()==<span class="stringliteral">&quot;Jonaitis&quot;</span>);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    REQUIRE(s.<a class="code hl_function" href="class_studentas.html#abe38c118e8e899b4de681f1d12adceab">getEgzaminas</a>()==7);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>}</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="testai_8cpp.html#adf293cad95af63e168ffa28addd16502">   59</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento isvesties metodas&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>{</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> s1(<span class="stringliteral">&quot;Jonas&quot;</span>, <span class="stringliteral">&quot;Jonaitis&quot;</span>, {10, 9, 8}, 7);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    std::ostringstream out;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    out &lt;&lt; s1;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    REQUIRE(out.str().find(<span class="stringliteral">&quot;Jonas&quot;</span>) != string::npos);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    REQUIRE(out.str().find(<span class="stringliteral">&quot;Jonaitis&quot;</span>) != string::npos);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>}</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="testai_8cpp.html#a1bbbb20b642d936a49942f4aa91f3fae">   67</a></span><a class="code hl_function" href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a>(<span class="stringliteral">&quot;Studento getteriai&quot;</span>, <span class="stringliteral">&quot;[Studentas]&quot;</span>)</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>{</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_class" href="class_studentas.html">Studentas</a> Stud(<span class="stringliteral">&quot;Vardenis&quot;</span>, <span class="stringliteral">&quot;Pavardenis&quot;</span>, {5, 8, 3}, 9);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    REQUIRE(Stud.getVardas()==<span class="stringliteral">&quot;Vardenis&quot;</span>);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    REQUIRE(Stud.getPavarde()==<span class="stringliteral">&quot;Pavardenis&quot;</span>);</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    REQUIRE(Stud.getEgzaminas()==9);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    REQUIRE(Stud.getGalutinis()==Stud.Galutinis());</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    REQUIRE(Stud.getGalutinis_mediana()==Stud.Galutinis_mediana());</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
 <div class="ttc" id="aclass_studentas_html"><div class="ttname"><a href="class_studentas.html">Studentas</a></div><div class="ttdef"><b>Definition</b> <a href="mylib_8h_source.html#l00114">mylib.h:115</a></div></div>
 <div class="ttc" id="aclass_studentas_html_abe38c118e8e899b4de681f1d12adceab"><div class="ttname"><a href="class_studentas.html#abe38c118e8e899b4de681f1d12adceab">Studentas::getEgzaminas</a></div><div class="ttdeci">int getEgzaminas() const</div><div class="ttdef"><b>Definition</b> <a href="mylib_8h_source.html#l00135">mylib.h:135</a></div></div>
 <div class="ttc" id="aclass_zmogus_html_a11ee9ac120fbb7d6a4e1f4da3a602b63"><div class="ttname"><a href="class_zmogus.html#a11ee9ac120fbb7d6a4e1f4da3a602b63">Zmogus::getPavarde</a></div><div class="ttdeci">string getPavarde() const</div><div class="ttdef"><b>Definition</b> <a href="mylib_8h_source.html#l00070">mylib.h:70</a></div></div>
 <div class="ttc" id="aclass_zmogus_html_aaea44664c236e2fadf022f3821862499"><div class="ttname"><a href="class_zmogus.html#aaea44664c236e2fadf022f3821862499">Zmogus::getVardas</a></div><div class="ttdeci">string getVardas() const</div><div class="ttdef"><b>Definition</b> <a href="mylib_8h_source.html#l00064">mylib.h:64</a></div></div>
 <div class="ttc" id="amylib_8h_html"><div class="ttname"><a href="mylib_8h.html">mylib.h</a></div></div>
-<div class="ttc" id="atestai_8cpp_html_a7ee800c1ba8857d8bd3d4616315d96d9"><div class="ttname"><a href="testai_8cpp.html#a7ee800c1ba8857d8bd3d4616315d96d9">testuoti</a></div><div class="ttdeci">void testuoti()</div><div class="ttdef"><b>Definition</b> <a href="#l00078">testai.cpp:78</a></div></div>
-<div class="ttc" id="atestai_8cpp_html_aab6698facb0ace8534455f612dfff43f"><div class="ttname"><a href="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f">TEST_CASE</a></div><div class="ttdeci">TEST_CASE(&quot;Default konstruktorius&quot;, &quot;[Default] [konstruktorius]&quot;)</div><div class="ttdef"><b>Definition</b> <a href="#l00005">testai.cpp:5</a></div></div>
+<div class="ttc" id="atestai_8cpp_html_a965ca12cca9a3153ad0b947052cc6c9e"><div class="ttname"><a href="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e">TEST_CASE</a></div><div class="ttdeci">TEST_CASE(&quot;Studento default konstruktorius&quot;, &quot;[Studentas]&quot;)</div><div class="ttdef"><b>Definition</b> <a href="#l00004">testai.cpp:4</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

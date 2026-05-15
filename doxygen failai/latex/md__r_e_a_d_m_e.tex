@@ -2,115 +2,86 @@
 \hypertarget{md__r_e_a_d_m_e}{}\label{md__r_e_a_d_m_e}\index{Objektinis-\/programavimas@{Objektinis-\/programavimas}}
 \label{md__r_e_a_d_m_e_autotoc_md0}%
 \Hypertarget{md__r_e_a_d_m_e_autotoc_md0}%
-\hypertarget{md__r_e_a_d_m_e_autotoc_md1}{}\doxysection{\texorpdfstring{V1.\+1 versija}{V1.\+1 versija}}\label{md__r_e_a_d_m_e_autotoc_md1}
-Kiekvienai lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti {\bfseries{vector}} tipo konteineriai, atlikti tyrimai su skirtingomis optimizavimo vėliavėlėmis -\/ {\bfseries{o1}}, {\bfseries{o2}} ir {\bfseries{o3}}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md1}{}\doxysection{\texorpdfstring{V3.\+0 versija}{V3.\+0 versija}}\label{md__r_e_a_d_m_e_autotoc_md1}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md2}{}\doxysection{\texorpdfstring{{\bfseries{Vector}} klasės funkcijų aprašymai:\+}{{\bfseries{Vector}} klasės funkcijų aprašymai:\+}}\label{md__r_e_a_d_m_e_autotoc_md2}
 
-{\bfseries{Klasių analizė}} 
+\begin{DoxyEnumerate}
+\item {\bfseries{pop\+\_\+back()}} -\/ pašalina paskutinį elementą iš vektoriaus. Jei {\itshape \+\_\+size \texorpdfstring{$>$}{>} 0}, tiesiog sumažiname {\itshape \+\_\+size} vienetu. Jei vektorius jau tuščias, grąžinama klaidą {\itshape std::\+out\+\_\+of\+\_\+range}.
+\item {\bfseries{erase(\+T\texorpdfstring{$\ast$}{*} pos)}} -\/ pašalina elementą pagal rodyklę (pos):\+
+\end{DoxyEnumerate}
+\begin{DoxyItemize}
+\item patikrina, ar pos yra vektoriaus ribose (data \texorpdfstring{$<$}{<}= pos \texorpdfstring{$<$}{<} data + \+\_\+size) ir ar vektorius netuščias
+\item Apskaičiuoja indeksą:\+ index = pos -\/ data
+\item Perstumia visus elementus po to indekso vienu į kairę
+\item Sumažina \+\_\+size
+\end{DoxyItemize}
+\begin{DoxyEnumerate}
+\item {\bfseries{assign(\+T\texorpdfstring{$\ast$}{*} first, T\texorpdfstring{$\ast$}{*} last)}} -\/ priskiria vektoriui naujus duomenis iš intervalo \+[first, last):\+
+\end{DoxyEnumerate}
+\begin{DoxyItemize}
+\item Suskaičiuoja, kiek elementų bus (count)
+\item Išvalo senus duomenis (clear())
+\item Jei reikia daugiau vietos nei turima {\itshape \+\_\+capacity} -\/ atlaisvina seną atmintį ir sukuria naują masyvą
+\item Nukopijuoja elementus iš intervalo į {\itshape data}
+\item Atnaujina {\itshape \+\_\+size}
+\end{DoxyItemize}
+\begin{DoxyEnumerate}
+\item {\bfseries{operator==}} -\/ palygina du vektorius:\+
+\end{DoxyEnumerate}
+\begin{DoxyItemize}
+\item Jei dydžiai skiriasi -\/ {\itshape false}
+\item Jei bent vienas elementas skiriasi -\/ {\itshape false}
+\item Jei visi elementai vienodi -\/ {\itshape true}
+\end{DoxyItemize}
+\begin{DoxyEnumerate}
+\item {\bfseries{operator\+[$\,$]\+(size\+\_\+t index)}} -\/ leidžia pasiekti elementą pagal indeksą (kaip masyve):\+
+\end{DoxyEnumerate}
+\begin{DoxyItemize}
+\item Jei indeksas už ribų (index \texorpdfstring{$>$}{>}= \+\_\+size) -\/ klaida
+\item Kitu atveju grąžina nuorodą į elementą (T\&), todėl galima elementą skaityti {\itshape (v\+[1]\+)} ir keisti {\itshape (v\+[1]\+ = 5)}
+\end{DoxyItemize}\hypertarget{md__r_e_a_d_m_e_autotoc_md3}{}\doxysection{\texorpdfstring{std::\+vector ir Vector klasės objektų užpildymo spartos analizė ir atminties perskirstymo palyginimas}{std::\+vector ir Vector klasės objektų užpildymo spartos analizė ir atminties perskirstymo palyginimas}}\label{md__r_e_a_d_m_e_autotoc_md3}
+Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti {\bfseries{std::\+vector}} ir {\bfseries{\doxylink{class_vector}{Vector}}} tipo konteineriai su failais, kuriuose buvo 10000, 100000, 1000000, 10000000 ir 100000000 elementų.
+
+
 \begin{DoxyTable}{3}{}{}{1}
-\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Failų dydžiai  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}100000 dydžio failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}1000000 dydžio failas  \\
-Failo nuskaitymas  &0,178971333  &1,711526667  \\
-Rikiavimas  &0,247536  &3,258963333  \\
-Skirstymas į 2 kategorijas  &0,0115029  &0,118587333  \\
-Spausdinimas  &0,149683  &1,124083333  \\
-Iš viso  &0,590147  &6,214986667  \\
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Failų dydžiai  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}vector  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Nuosava \doxylink{class_vector}{Vector} klasė  \\
+10000  &0,0001042  &6,81333E-\/05  \\
+100000  &0,0004541  &0,0004279  \\
+1000000  &0,003626267  &0,0032637  \\
+10000000  &0,043559767  &0,043039633  \\
+100000000  &0,368765333  &0,409501667  \\
 \end{DoxyTable}
 
 
-{\bfseries{Struktūrų analizė}}
+Kaip matome, su mažesnės apimties failais nuosava klasė {\bfseries{\doxylink{class_vector}{Vector}}} objektus užpildydavo greičiau.
 
+Užpildant 100000000 elementų vektorių, tiek {\bfseries{std::\+vector}}, tiek {\bfseries{\doxylink{class_vector}{Vector}}} atmintį perskirstė 27 kartus.\hypertarget{md__r_e_a_d_m_e_autotoc_md4}{}\doxysection{\texorpdfstring{std::\+vector ir Vector klasės objektų funkcijų spartos analizė}{std::\+vector ir Vector klasės objektų funkcijų spartos analizė}}\label{md__r_e_a_d_m_e_autotoc_md4}
+Kiekvienai lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti {\bfseries{std::\+vector}} ir {\bfseries{\doxylink{class_vector}{Vector}}} tipo konteineriai.
 
-\begin{DoxyTable}{3}{}{}{1}
-\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Failų dydžiai  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}100000 dydžio failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}1000000 dydžio failas  \\
-Failo nuskaitymas  &0,153855667  &3,47111  \\
-Rikiavimas  &0,0717167  &0,896167333  \\
-Skirstymas į 2 kategorijas  &0,013489367  &0,237404333  \\
-Spausdinimas  &0,122633667  &1,14252  \\
-Iš viso  &0,363875333  &5,74894  \\
-\end{DoxyTable}
-
-
-{\itshape {\bfseries{Optimizavimo vėliavėlių analizė}}}
-
-Matuojamas tik bendras programos veikimo laikas
-
-{\bfseries{100 000 dydžio failas}}
+{\bfseries{std::\+vector analizė}}
 
 
 \begin{DoxyTable}{4}{}{}{1}
-\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Implementacija  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Build flag  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Testo vykdymo laikas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}.exe failo dydis  \\
-CLASS  &O1  &0,453891  &347 KB  \\
-CLASS  &O2  &0,460904667  &327 KB  \\
-CLASS  &O3  &0,470426  &352 KB  \\
-STRUCT  &O1  &0,402349667  &352 KB  \\
-STRUCT  &O2  &0,378048667  &319 KB  \\
-STRUCT  &O3  &0,387034667  &334 KB  \\
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Failų dydžiai  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}100000 dydžio failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}1000000 dydžio failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}10000000 dydžio failas  \\
+Failo nuskaitymas  &0,234228667  &3,44333  &19,3182  \\
+Rikiavimas  &0,127980667  &1,722416667  &21,453  \\
+Skirstymas į 2 kategorijas  &0,019669367  &0,213469  &1,47654  \\
+Spausdinimas  &0,310449333  &2,115636667  &29,9362  \\
+Iš viso  &0,694103  &7,495836667  &72,1852  \\
 \end{DoxyTable}
 
 
-{\bfseries{1 000 000 dydžio failas}}
+{\bfseries{\doxylink{class_vector}{Vector} analizė}}
 
 
 \begin{DoxyTable}{4}{}{}{1}
-\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Implementacija  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Build flag  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Testo vykdymo laikas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}.exe failo dydis  \\
-CLASS  &O1  &4,51037  &347 KB  \\
-CLASS  &O2  &4,501266667  &327 KB  \\
-CLASS  &O3  &4,508686667  &352 KB  \\
-STRUCT  &O1  &5,888936667  &352 KB  \\
-STRUCT  &O2  &5,683196667  &319 KB  \\
-STRUCT  &O3  &5,554806667  &334 KB  \\
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Failų dydžiai  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}100000 dydžio failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}1000000 dydžio failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}10000000 dydžio failas  \\
+Failo nuskaitymas  &0,247238  &3,25985  &18,28723333  \\
+Rikiavimas  &0,122469667  &1,99058  &22,06856667  \\
+Skirstymas į 2 kategorijas  &0,016863033  &0,185901333  &1,356126667  \\
+Spausdinimas  &0,220026  &2,772513333  &23,42366667  \\
+Iš viso  &0,608370667  &8,20978  &65,138  \\
 \end{DoxyTable}
 
 
-Matome, jog be optimizavimo vėliavėlių programos su klasėmis veikdavo truputį lėčiau negu su struktūromis, tačiau su optimizavimo vėliavėlėmis didesnės apimties failai apdorojami greičiau pasitelkiant klases.
-
- \hypertarget{md__r_e_a_d_m_e_autotoc_md2}{}\doxysection{\texorpdfstring{V1.\+2 versija}{V1.\+2 versija}}\label{md__r_e_a_d_m_e_autotoc_md2}
-
-\begin{DoxyTable}{2}{}{}{1}
-\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Metodas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}Paskirtis  \\
-Default konstruktorius  &Automatiškai priskiria reikšmes  \\
-Konstruktorius su parametrais  &Priskiria specifines reikšmes  \\
-Getteriai  &Grąžina tam tikro vieno parametro reikšmę  \\
-Kopijavimo konstruktorius  &Nukopijuoja visas tam tikro objekto reikšmes  \\
-Kopijavimo priskyrimas  &Nukopijuoja visas tam tikro objekto reikšmes (skirtumas toks, kad jau yra sukurtas default objektas, kuriam priskiriamos kito objekto reikšmės pasitelkiant = ženklą)  \\
-Move konstruktorius  &Perkelia visas vieno objekto reikšmes į kitą objektą ir ištrina pirmojo reikšmes  \\
-Move priskyrimas  &Perkelia visas vieno objekto reikšmes į kitą objektą ir ištrina pirmojo reikšmes (skirtumas toks, jog jau yra sukurtas default objektas, kuriam priskiriamos kito objekto reikšmės pasitelkiant = ženklą)  \\
-Destruktorius  &Ištrina objektui priskirtas reikšmes  \\
-Įvesties operatorius  &Leidžia iš pasirinkto srauto nuskaityti vieno objekto duomenis  \\
-Išvesties operatorius  &Leidžia į pasirinktą srautą įrašyti vieno objekto duomenis  \\
-\end{DoxyTable}
-
-
-Perdengtas įvedimo operatorius operator\texorpdfstring{$>$}{>}\texorpdfstring{$>$}{>} turi nuskaityti duomenis iš srauto ir užpildyti objektą.
-
-Perdengtas išvesties operatorius operator\texorpdfstring{$<$}{<}\texorpdfstring{$<$}{<} turi gražiai suformatuoti studento informaciją į tekstinį srautą.
-
-\hypertarget{md__r_e_a_d_m_e_autotoc_md3}{}\doxysection{\texorpdfstring{V1.\+5 versija}{V1.\+5 versija}}\label{md__r_e_a_d_m_e_autotoc_md3}
-Sukurta bazinė klasė {\bfseries{\doxylink{class_zmogus}{Zmogus}}}, iš kurios išvesta klasė {\bfseries{\doxylink{class_studentas}{Studentas}}}.
-
-Klasė {\bfseries{\doxylink{class_zmogus}{Zmogus}}} yra abstrakti -\/ tai reiškia, jog jos objektų kūrimas yra negalimas, galima kurti tik jos derived klasių objektus, šiuo atveju, {\bfseries{\doxylink{class_studentas}{Studentas}}} klasės objektus.
-
-
-
-Visi v1.\+2 versijoje realizuoti testai veikia su dabartine derived klase {\bfseries{\doxylink{class_studentas}{Studentas}}}.
-
-\hypertarget{md__r_e_a_d_m_e_autotoc_md4}{}\doxysection{\texorpdfstring{V2.\+0 versija}{V2.\+0 versija}}\label{md__r_e_a_d_m_e_autotoc_md4}
-Realizuoti pilnai veikiantys Unit (Catch) testai
-
-\hypertarget{md__r_e_a_d_m_e_autotoc_md5}{}\doxysection{\texorpdfstring{Naudojimo instrukcijos}{Naudojimo instrukcijos}}\label{md__r_e_a_d_m_e_autotoc_md5}
-
-\begin{DoxyEnumerate}
-\item Įsitikinkite, jog jūsų įrenginyje yra įdiegta CMake
-\end{DoxyEnumerate}
-\begin{DoxyItemize}
-\item Atsidarykite Command Prompt arba Power\+Shell
-\item Įveskite:\+ {\bfseries{cmake --version}}
-\item Jei terminalas parodo versiją, viskas gerai. Jei ne, reikia įsidiegti CMake
-\end{DoxyItemize}
-\begin{DoxyEnumerate}
-\item Raskite {\bfseries{run.\+bat}} failą (jis turi būti pagrindiniame projekto kataloge)
-\item Paleiskite {\bfseries{run.\+bat}} failą
-\end{DoxyEnumerate}
-\begin{DoxyItemize}
-\item {\itshape 1 variantas:\+} dukart spustelėkite failą
-\item {\itshape 2 variantas:\+} atidarykite Power\+Shell arba Command Prompt, nueikite į projekto katalogą ir įveskite \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}.\textbackslash{}run.bat\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} 
-\end{DoxyItemize}
+Kaip matome, nuosava klasė {\bfseries{\doxylink{class_vector}{Vector}}} dažniau veikdavo greičiau negu {\bfseries{std::\+vector}}. 

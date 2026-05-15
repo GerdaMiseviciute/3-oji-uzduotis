@@ -5,14 +5,23 @@
 </OBJECT>
 <UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#ae8dfa135fec20c87550383b3ae20dff0"><param name="Name" value="assign(size_t count, const T &amp;value)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#afa6b2a233d84f04fcaf4a58547414ca5"><param name="Name" value="assign(T *first, T *last)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a9258e84ecd3d5311a4652518cf9281fe"><param name="Name" value="at(size_t index) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a7495aa482571ad81f957802387770123"><param name="Name" value="at(size_t index)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#ae6287eaea966d3ef4fd753d27ee0eaab"><param name="Name" value="atminties_perskirstymai()"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#ae6287eaea966d3ef4fd753d27ee0eaab"><param name="Name" value="funkcijos.cpp"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ae6287eaea966d3ef4fd753d27ee0eaab"><param name="Name" value="atminties_perskirstymai()"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ae6287eaea966d3ef4fd753d27ee0eaab"><param name="Name" value="funkcijos.h"></OBJECT>
+  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#ae2094e298cbe0394557b9213942a31d1"><param name="Name" value="back() const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a6decf0bdeb6849bfcc151b2c514f639f"><param name="Name" value="back()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a43e6d258af863820f74ac2134381b086"><param name="Name" value="begin() const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a48330adb902d17d3fbed6e83fd58976f"><param name="Name" value="begin()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a85c39fed5822d2a03a3250336039c933"><param name="Name" value="capacity() const"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a34b4c3eca7342fbc4cba090d02139902"><param name="Name" value="CATCH_CONFIG_RUNNER"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#a34b4c3eca7342fbc4cba090d02139902"><param name="Name" value="CATCH_CONFIG_RUNNER"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a0aec5a86319470f0178ee6740819fd49"><param name="Name" value="cbegin() const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#af3ed5edac9bb41b6cbf9e970828a05f6"><param name="Name" value="cend() const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_studentas.html#af2bec5187ceba21407c1372bf74354cd"><param name="Name" value="Clear()"></OBJECT>
@@ -70,6 +79,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a0061cc9127a9cbf541439121998a1fdd"><param name="Name" value="front()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html"><param name="Name" value="funkcijos.cpp"></OBJECT>
   <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#ae6287eaea966d3ef4fd753d27ee0eaab"><param name="Name" value="atminties_perskirstymai()"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html"><param name="Name" value="funkcijos.cpp"></OBJECT>
+  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#a01605a781d2c2c4c487cee26fc0208d5"><param name="Name" value="did_gal_med(Studentas &amp;A, Studentas &amp;B)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html"><param name="Name" value="funkcijos.cpp"></OBJECT>
@@ -118,11 +131,23 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html"><param name="Name" value="funkcijos.cpp"></OBJECT>
   <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#ab7b7a1be3ee1538561dde3b645f0780f"><param name="Name" value="rikiuoti(Vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html"><param name="Name" value="funkcijos.cpp"></OBJECT>
+  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#a6694e36dd8172b34ee7701ec591e9cfe"><param name="Name" value="rikiuoti(vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html"><param name="Name" value="funkcijos.cpp"></OBJECT>
   <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#abec7adf780af88edd22bf66a6362d616"><param name="Name" value="spartos_analize(unsigned int n)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html"><param name="Name" value="funkcijos.cpp"></OBJECT>
+  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#ae8136b9519c9ec53e58efe24d5d6dcce"><param name="Name" value="testas_1(int n)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ae6287eaea966d3ef4fd753d27ee0eaab"><param name="Name" value="atminties_perskirstymai()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
   <UL>
@@ -166,10 +191,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ab029e159de361f869b1eafcc91a00ef4"><param name="Name" value="konstruktoriu_testas()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#abd0bcd8473b4e0ac5e6447ce006c9719"><param name="Name" value="maz_gal_med(Studentas &amp;A, Studentas &amp;B)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
@@ -210,6 +231,10 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
   <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ab7b7a1be3ee1538561dde3b645f0780f"><param name="Name" value="rikiuoti(Vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
+  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a6694e36dd8172b34ee7701ec591e9cfe"><param name="Name" value="rikiuoti(vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
@@ -223,6 +248,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a0f7d135416a64121215177b5847317fb"><param name="Name" value="skaitymas_is_failo(Konteineris &amp;studentai)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#abec7adf780af88edd22bf66a6362d616"><param name="Name" value="spartos_analize(unsigned int n)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
   <UL>
@@ -250,10 +279,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="testuoti()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html"><param name="Name" value="funkcijos.h"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ad5b45dc654e54526bafc1ed8193305c9"><param name="Name" value="vector_list_deque(Konteineris &amp;studentai)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_studentas.html#a98c3c68f2f06175eb098f9d1a41982e0"><param name="Name" value="Galutinis()"></OBJECT>
@@ -271,9 +296,23 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_zmogus.html#a8703456f6dd39e1fbf5c3e5744f3757b"><param name="Name" value="getVardas()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#ad450bd177d42f3057a397d23404add90"><param name="Name" value="insert(T *pos, const T &amp;value)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#ab468861c5e6b4e899846af0fc934dcad"><param name="Name" value="insert(T *pos, int count, const T &amp;value)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ab029e159de361f869b1eafcc91a00ef4"><param name="Name" value="konstruktoriu_testas()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4"><param name="Name" value="main()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4"><param name="Name" value="main.cpp"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html"><param name="Name" value="main.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#a34b4c3eca7342fbc4cba090d02139902"><param name="Name" value="CATCH_CONFIG_RUNNER"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html"><param name="Name" value="main.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4"><param name="Name" value="main()"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html"><param name="Name" value="main.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="testuoti()"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html"><param name="Name" value="main.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#a2f325ae07a833e2464c36ab00a423e7a"><param name="Name" value="testuoti_vektoriu()"></OBJECT>
+  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a442b72c70b33b62d49c99845385bba51"><param name="Name" value="max_size() const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#abd0bcd8473b4e0ac5e6447ce006c9719"><param name="Name" value="maz_gal_med(Studentas &amp;A, Studentas &amp;B)"></OBJECT>
   <UL>
@@ -307,6 +346,7 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a454e8b91b4cb58448bf75f0b43c4009d"><param name="Name" value="funkcijos.h"></OBJECT>
   </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="mylib_8h.html#a1ed8f3c9fd37da524db5254ad66006ea"><param name="Name" value="mylib.h"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="md__r_e_a_d_m_e.html"><param name="Name" value="Objektinis-programavimas"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a30f33a5c9c7650dad5b605769e401830"><param name="Name" value="operator!=(const Vector &amp;A) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_studentas.html#a1534933df82fca4d259edc1614d76593"><param name="Name" value="operator&lt;&lt;(std::ostream &amp;out, const Studentas &amp;A)"></OBJECT>
@@ -356,14 +396,10 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a15705ed74b3d48017aee8ed963a2a53c"><param name="Name" value="funkcijos.h"></OBJECT>
   </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#ab7b7a1be3ee1538561dde3b645f0780f"><param name="Name" value="rikiuoti(Vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#a6694e36dd8172b34ee7701ec591e9cfe"><param name="Name" value="rikiuoti(vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#a6694e36dd8172b34ee7701ec591e9cfe"><param name="Name" value="funkcijos.cpp"></OBJECT>
-  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ab7b7a1be3ee1538561dde3b645f0780f"><param name="Name" value="rikiuoti(Vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a6694e36dd8172b34ee7701ec591e9cfe"><param name="Name" value="rikiuoti(vector&lt; Studentas &gt; &amp;studentai, char tvarka, string b)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a6694e36dd8172b34ee7701ec591e9cfe"><param name="Name" value="funkcijos.h"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_zmogus.html#ac34eb9eb78f1c75080df7230ca61f2d2"><param name="Name" value="setPavarde(const string &amp;p)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_zmogus.html#a2158d2752cd52e970ac4c809446e9d8b"><param name="Name" value="setVardas(const string &amp;v)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#ad6454ce193263b8000d4c18cb0c3a0c8"><param name="Name" value="shrink_to_fit()"></OBJECT>
@@ -371,6 +407,14 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a989f341df29f32b641d9db5c6051f6ed"><param name="Name" value="skaiciavimai(Studentas &amp;A)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a6a116faf7381dc3de8009693c71986b0"><param name="Name" value="skaitymas(Konteineris &amp;studentai)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a0f7d135416a64121215177b5847317fb"><param name="Name" value="skaitymas_is_failo(Konteineris &amp;studentai)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#abec7adf780af88edd22bf66a6362d616"><param name="Name" value="spartos_analize(unsigned int n)"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#abec7adf780af88edd22bf66a6362d616"><param name="Name" value="funkcijos.cpp"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#abec7adf780af88edd22bf66a6362d616"><param name="Name" value="spartos_analize(unsigned int n)"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#abec7adf780af88edd22bf66a6362d616"><param name="Name" value="funkcijos.h"></OBJECT>
+  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ae8987f4f5382d20b13aa802339d9a1ec"><param name="Name" value="spausdinimas(const Konteineris &amp;studentai)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a453cb6b35b898c68e7d0917b978004d1"><param name="Name" value="spausdinimas_i_ekrana(const Konteineris &amp;studentai)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a1fe05e8a09de1a79df959528c1cc563a"><param name="Name" value="spausdinimas_i_faila(const Konteineris &amp;studentai)"></OBJECT>
@@ -461,59 +505,56 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="class_studentas.html#a63e449e0f51a0b14340d02ee71b4be23"><param name="Name" value="~Studentas()"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#afdbb8b5b0c8736f3020eff45b6643bc9"><param name="Name" value="swap(Vector &amp;a, Vector &amp;b)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f"><param name="Name" value="TEST_CASE(&quot;Default konstruktorius&quot;, &quot;[Default] [konstruktorius]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a0e5e7907776f14648b6832d15253a077"><param name="Name" value="TEST_CASE(&quot;Getteriai&quot;, &quot;[Getteriai]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a9bd8fbf3f140396b7a1a029191bea6bb"><param name="Name" value="TEST_CASE(&quot;Isvesties metodas&quot;, &quot;[Isvesties] [metodas]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ac143777db9e77779b54254f18de129e7"><param name="Name" value="TEST_CASE(&quot;Ivesties metodas&quot;, &quot;[Ivesties] [metodas]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a925ad31cbdc77b0c736f0f076a2d2067"><param name="Name" value="TEST_CASE(&quot;Konstruktorius su parametrais&quot;, &quot;[Konstruktorius] [su] [parametrais]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a77257a23bf703f68d79438fbb45ca33e"><param name="Name" value="TEST_CASE(&quot;Kopijavimo konstruktorius&quot;, &quot;[Kopijavimo] [konstruktorius]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a10199f43880f9745fe9a50d76e17ef3d"><param name="Name" value="TEST_CASE(&quot;Kopijavimo priskyrimas&quot;, &quot;[Kopijavimo] [priskyrimas]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a7b00dd601dbeb0624018cd20753a85f1"><param name="Name" value="TEST_CASE(&quot;Move konstruktorius&quot;, &quot;[Move] [konstruktorius]&quot;)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ae22287c4f5f82fb5b8a431f141bd593a"><param name="Name" value="TEST_CASE(&quot;Move priskyrimas&quot;, &quot;[Move] [priskyrimas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="mylib_8h.html#a1ed8f3c9fd37da524db5254ad66006ea"><param name="Name" value="swap(Vector&lt; T &gt; &amp;a, Vector&lt; T &gt; &amp;b)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#ac66b0bf0c62ffe1803d04e0c6c02619d"><param name="Name" value="TEST_CASE(&quot;Capacity&quot;, &quot;[vector]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#afeeae9fa16fe8c72950a12955eb59a10"><param name="Name" value="TEST_CASE(&quot;Element access&quot;, &quot;[vector]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#adc159e816e4476f762e74f281e64696b"><param name="Name" value="TEST_CASE(&quot;Konstruktoriai ir rule of five&quot;, &quot;[vector]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#a470e6f19031459caeca9dfd0346cbdc0"><param name="Name" value="TEST_CASE(&quot;Modifiers&quot;, &quot;[vector]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#a23ff7e554934d88e3b4d21ea000f75ee"><param name="Name" value="TEST_CASE(&quot;Operatoriai&quot;, &quot;[vector]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e"><param name="Name" value="TEST_CASE(&quot;Studento default konstruktorius&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a1bbbb20b642d936a49942f4aa91f3fae"><param name="Name" value="TEST_CASE(&quot;Studento getteriai&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#adf293cad95af63e168ffa28addd16502"><param name="Name" value="TEST_CASE(&quot;Studento isvesties metodas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ab6e0f06368833dd84386bc2ae6c71ffd"><param name="Name" value="TEST_CASE(&quot;Studento ivesties metodas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a8a8c5b339adbac8f0c836b2cc7e1c7ed"><param name="Name" value="TEST_CASE(&quot;Studento konstruktorius su parametrais&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a6266a2b03787b8e4cb99fe63dd844b8a"><param name="Name" value="TEST_CASE(&quot;Studento kopijavimo konstruktorius&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a017e3f2eb82e3a00c5a836f60aa12b2c"><param name="Name" value="TEST_CASE(&quot;Studento kopijavimo priskyrimas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ad3ae65814256bb9078bca1f51c6226ef"><param name="Name" value="TEST_CASE(&quot;Studento move konstruktorius&quot;, &quot;[Studentas]&quot;)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a98ed1ead9ccf51f37111a9518682e9fd"><param name="Name" value="TEST_CASE(&quot;Studento move priskyrimas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a34b4c3eca7342fbc4cba090d02139902"><param name="Name" value="CATCH_CONFIG_RUNNER"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a965ca12cca9a3153ad0b947052cc6c9e"><param name="Name" value="TEST_CASE(&quot;Studento default konstruktorius&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#aab6698facb0ace8534455f612dfff43f"><param name="Name" value="TEST_CASE(&quot;Default konstruktorius&quot;, &quot;[Default] [konstruktorius]&quot;)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a1bbbb20b642d936a49942f4aa91f3fae"><param name="Name" value="TEST_CASE(&quot;Studento getteriai&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a0e5e7907776f14648b6832d15253a077"><param name="Name" value="TEST_CASE(&quot;Getteriai&quot;, &quot;[Getteriai]&quot;)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#adf293cad95af63e168ffa28addd16502"><param name="Name" value="TEST_CASE(&quot;Studento isvesties metodas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a9bd8fbf3f140396b7a1a029191bea6bb"><param name="Name" value="TEST_CASE(&quot;Isvesties metodas&quot;, &quot;[Isvesties] [metodas]&quot;)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ab6e0f06368833dd84386bc2ae6c71ffd"><param name="Name" value="TEST_CASE(&quot;Studento ivesties metodas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ac143777db9e77779b54254f18de129e7"><param name="Name" value="TEST_CASE(&quot;Ivesties metodas&quot;, &quot;[Ivesties] [metodas]&quot;)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a8a8c5b339adbac8f0c836b2cc7e1c7ed"><param name="Name" value="TEST_CASE(&quot;Studento konstruktorius su parametrais&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a925ad31cbdc77b0c736f0f076a2d2067"><param name="Name" value="TEST_CASE(&quot;Konstruktorius su parametrais&quot;, &quot;[Konstruktorius] [su] [parametrais]&quot;)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a6266a2b03787b8e4cb99fe63dd844b8a"><param name="Name" value="TEST_CASE(&quot;Studento kopijavimo konstruktorius&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a77257a23bf703f68d79438fbb45ca33e"><param name="Name" value="TEST_CASE(&quot;Kopijavimo konstruktorius&quot;, &quot;[Kopijavimo] [konstruktorius]&quot;)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a017e3f2eb82e3a00c5a836f60aa12b2c"><param name="Name" value="TEST_CASE(&quot;Studento kopijavimo priskyrimas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a10199f43880f9745fe9a50d76e17ef3d"><param name="Name" value="TEST_CASE(&quot;Kopijavimo priskyrimas&quot;, &quot;[Kopijavimo] [priskyrimas]&quot;)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ad3ae65814256bb9078bca1f51c6226ef"><param name="Name" value="TEST_CASE(&quot;Studento move konstruktorius&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a7b00dd601dbeb0624018cd20753a85f1"><param name="Name" value="TEST_CASE(&quot;Move konstruktorius&quot;, &quot;[Move] [konstruktorius]&quot;)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#ae22287c4f5f82fb5b8a431f141bd593a"><param name="Name" value="TEST_CASE(&quot;Move priskyrimas&quot;, &quot;[Move] [priskyrimas]&quot;)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html"><param name="Name" value="testai.cpp"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="testuoti()"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a98ed1ead9ccf51f37111a9518682e9fd"><param name="Name" value="TEST_CASE(&quot;Studento move priskyrimas&quot;, &quot;[Studentas]&quot;)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8cpp.html#ae8136b9519c9ec53e58efe24d5d6dcce"><param name="Name" value="testas_1(int n)"></OBJECT>
   <UL>
@@ -525,14 +566,8 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a2ac9d11c6538cfe2daed38b755956b43"><param name="Name" value="testas_2(Konteineris &amp;studentai, int n)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#af57eec912ada2c6a49b43968858547d7"><param name="Name" value="testas_3(Konteineris &amp;studentai, int n)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="testuoti()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="funkcijos.h"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="testuoti()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="testai_8cpp.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="testai.cpp"></OBJECT>
-  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#a7ee800c1ba8857d8bd3d4616315d96d9"><param name="Name" value="testuoti()"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="main_8cpp.html#a2f325ae07a833e2464c36ab00a423e7a"><param name="Name" value="testuoti_vektoriu()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html"><param name="Name" value="Vector"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a39d6069675db4ecfc1ab81d440da759a"><param name="Name" value="Vector()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a83ed77764ab028ba5f5177a5926effa7"><param name="Name" value="Vector(const Vector &amp;v)"></OBJECT>
@@ -543,6 +578,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html"><param name="Name" value="Vector"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#ae8dfa135fec20c87550383b3ae20dff0"><param name="Name" value="assign(size_t count, const T &amp;value)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html"><param name="Name" value="Vector"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#afa6b2a233d84f04fcaf4a58547414ca5"><param name="Name" value="assign(T *first, T *last)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html"><param name="Name" value="Vector"></OBJECT>
   <UL>
@@ -690,10 +729,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html"><param name="Name" value="Vector"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#afdbb8b5b0c8736f3020eff45b6643bc9"><param name="Name" value="swap(Vector &amp;a, Vector &amp;b)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html"><param name="Name" value="Vector"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#a39d6069675db4ecfc1ab81d440da759a"><param name="Name" value="Vector()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html"><param name="Name" value="Vector"></OBJECT>
@@ -721,6 +756,26 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="class_vector.html#afd524fac19e6d3d69db5198ffe2952b0"><param name="Name" value="~Vector()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="funkcijos_8h.html#ad5b45dc654e54526bafc1ed8193305c9"><param name="Name" value="vector_list_deque(Konteineris &amp;studentai)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html"><param name="Name" value="vector_testai.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#ac66b0bf0c62ffe1803d04e0c6c02619d"><param name="Name" value="TEST_CASE(&quot;Capacity&quot;, &quot;[vector]&quot;)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html"><param name="Name" value="vector_testai.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#afeeae9fa16fe8c72950a12955eb59a10"><param name="Name" value="TEST_CASE(&quot;Element access&quot;, &quot;[vector]&quot;)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html"><param name="Name" value="vector_testai.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#adc159e816e4476f762e74f281e64696b"><param name="Name" value="TEST_CASE(&quot;Konstruktoriai ir rule of five&quot;, &quot;[vector]&quot;)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html"><param name="Name" value="vector_testai.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#a470e6f19031459caeca9dfd0346cbdc0"><param name="Name" value="TEST_CASE(&quot;Modifiers&quot;, &quot;[vector]&quot;)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html"><param name="Name" value="vector_testai.cpp"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="vector__testai_8cpp.html#a23ff7e554934d88e3b4d21ea000f75ee"><param name="Name" value="TEST_CASE(&quot;Operatoriai&quot;, &quot;[vector]&quot;)"></OBJECT>
+  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_zmogus.html"><param name="Name" value="Zmogus"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_zmogus.html#aa7a8ba4d3c4778f9b35d59eef3e72574"><param name="Name" value="Zmogus()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="class_zmogus.html#aff77bde0305cc1b0eba20c37155551ec"><param name="Name" value="Zmogus(const Zmogus &amp;s)"></OBJECT>

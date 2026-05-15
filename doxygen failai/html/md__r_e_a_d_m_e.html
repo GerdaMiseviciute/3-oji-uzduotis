@@ -43,133 +43,97 @@
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="autotoc_md0"></a></p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
-V1.1 versija</h1>
-<p>Kiekvienai lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti <b>vector</b> tipo konteineriai, atlikti tyrimai su skirtingomis optimizavimo vėliavėlėmis - <b>o1</b>, <b>o2</b> ir <b>o3</b></p>
-<p><b>Klasių analizė</b> </p><table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Failų dydžiai  </th><th class="markdownTableHeadNone">100000 dydžio failas  </th><th class="markdownTableHeadNone">1000000 dydžio failas  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Failo nuskaitymas  </td><td class="markdownTableBodyNone">0,178971333  </td><td class="markdownTableBodyNone">1,711526667  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Rikiavimas  </td><td class="markdownTableBodyNone">0,247536  </td><td class="markdownTableBodyNone">3,258963333  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Skirstymas į 2 kategorijas  </td><td class="markdownTableBodyNone">0,0115029  </td><td class="markdownTableBodyNone">0,118587333  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Spausdinimas  </td><td class="markdownTableBodyNone">0,149683  </td><td class="markdownTableBodyNone">1,124083333  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Iš viso  </td><td class="markdownTableBodyNone">0,590147  </td><td class="markdownTableBodyNone">6,214986667  </td></tr>
-</table>
-<p><b>Struktūrų analizė</b></p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Failų dydžiai  </th><th class="markdownTableHeadNone">100000 dydžio failas  </th><th class="markdownTableHeadNone">1000000 dydžio failas  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Failo nuskaitymas  </td><td class="markdownTableBodyNone">0,153855667  </td><td class="markdownTableBodyNone">3,47111  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Rikiavimas  </td><td class="markdownTableBodyNone">0,0717167  </td><td class="markdownTableBodyNone">0,896167333  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Skirstymas į 2 kategorijas  </td><td class="markdownTableBodyNone">0,013489367  </td><td class="markdownTableBodyNone">0,237404333  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Spausdinimas  </td><td class="markdownTableBodyNone">0,122633667  </td><td class="markdownTableBodyNone">1,14252  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Iš viso  </td><td class="markdownTableBodyNone">0,363875333  </td><td class="markdownTableBodyNone">5,74894  </td></tr>
-</table>
-<p><em><b>Optimizavimo vėliavėlių analizė</b></em></p>
-<p>Matuojamas tik bendras programos veikimo laikas</p>
-<p><b>100 000 dydžio failas</b></p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Implementacija  </th><th class="markdownTableHeadNone">Build flag  </th><th class="markdownTableHeadNone">Testo vykdymo laikas  </th><th class="markdownTableHeadNone">.exe failo dydis  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">CLASS  </td><td class="markdownTableBodyNone">O1  </td><td class="markdownTableBodyNone">0,453891  </td><td class="markdownTableBodyNone">347 KB  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">CLASS  </td><td class="markdownTableBodyNone">O2  </td><td class="markdownTableBodyNone">0,460904667  </td><td class="markdownTableBodyNone">327 KB  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">CLASS  </td><td class="markdownTableBodyNone">O3  </td><td class="markdownTableBodyNone">0,470426  </td><td class="markdownTableBodyNone">352 KB  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">STRUCT  </td><td class="markdownTableBodyNone">O1  </td><td class="markdownTableBodyNone">0,402349667  </td><td class="markdownTableBodyNone">352 KB  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">STRUCT  </td><td class="markdownTableBodyNone">O2  </td><td class="markdownTableBodyNone">0,378048667  </td><td class="markdownTableBodyNone">319 KB  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">STRUCT  </td><td class="markdownTableBodyNone">O3  </td><td class="markdownTableBodyNone">0,387034667  </td><td class="markdownTableBodyNone">334 KB  </td></tr>
-</table>
-<p><b>1 000 000 dydžio failas</b></p>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Implementacija  </th><th class="markdownTableHeadNone">Build flag  </th><th class="markdownTableHeadNone">Testo vykdymo laikas  </th><th class="markdownTableHeadNone">.exe failo dydis  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">CLASS  </td><td class="markdownTableBodyNone">O1  </td><td class="markdownTableBodyNone">4,51037  </td><td class="markdownTableBodyNone">347 KB  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">CLASS  </td><td class="markdownTableBodyNone">O2  </td><td class="markdownTableBodyNone">4,501266667  </td><td class="markdownTableBodyNone">327 KB  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">CLASS  </td><td class="markdownTableBodyNone">O3  </td><td class="markdownTableBodyNone">4,508686667  </td><td class="markdownTableBodyNone">352 KB  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">STRUCT  </td><td class="markdownTableBodyNone">O1  </td><td class="markdownTableBodyNone">5,888936667  </td><td class="markdownTableBodyNone">352 KB  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">STRUCT  </td><td class="markdownTableBodyNone">O2  </td><td class="markdownTableBodyNone">5,683196667  </td><td class="markdownTableBodyNone">319 KB  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">STRUCT  </td><td class="markdownTableBodyNone">O3  </td><td class="markdownTableBodyNone">5,554806667  </td><td class="markdownTableBodyNone">334 KB  </td></tr>
-</table>
-<p>Matome, jog be optimizavimo vėliavėlių programos su klasėmis veikdavo truputį lėčiau negu su struktūromis, tačiau su optimizavimo vėliavėlėmis didesnės apimties failai apdorojami greičiau pasitelkiant klases.</p>
-<p><img src="Screenshot 2026-04-03 002301.png" alt="alt text" class="inline"/> <img src="Screenshot 2026-04-03 002413.png" alt="alt text" class="inline"/></p>
+V3.0 versija</h1>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
-V1.2 versija</h1>
+<b>Vector</b> klasės funkcijų aprašymai:</h1>
+<ol type="1">
+<li><b>pop_back()</b> - pašalina paskutinį elementą iš vektoriaus. Jei <em>_size &gt; 0</em>, tiesiog sumažiname <em>_size</em> vienetu. Jei vektorius jau tuščias, grąžinama klaidą <em>std::out_of_range</em>.</li>
+<li><b>erase(T* pos)</b> - pašalina elementą pagal rodyklę (pos):</li>
+</ol>
+<ul>
+<li>patikrina, ar pos yra vektoriaus ribose (data &lt;= pos &lt; data + _size) ir ar vektorius netuščias</li>
+<li>Apskaičiuoja indeksą: index = pos - data</li>
+<li>Perstumia visus elementus po to indekso vienu į kairę</li>
+<li>Sumažina _size</li>
+</ul>
+<ol type="1">
+<li><b>assign(T* first, T* last)</b> - priskiria vektoriui naujus duomenis iš intervalo [first, last):</li>
+</ol>
+<ul>
+<li>Suskaičiuoja, kiek elementų bus (count)</li>
+<li>Išvalo senus duomenis (clear())</li>
+<li>Jei reikia daugiau vietos nei turima <em>_capacity</em> - atlaisvina seną atmintį ir sukuria naują masyvą</li>
+<li>Nukopijuoja elementus iš intervalo į <em>data</em></li>
+<li>Atnaujina <em>_size</em></li>
+</ul>
+<ol type="1">
+<li><b>operator==</b> - palygina du vektorius:</li>
+</ol>
+<ul>
+<li>Jei dydžiai skiriasi - <em>false</em></li>
+<li>Jei bent vienas elementas skiriasi - <em>false</em></li>
+<li>Jei visi elementai vienodi - <em>true</em></li>
+</ul>
+<ol type="1">
+<li><b>operator[](size_t index)</b> - leidžia pasiekti elementą pagal indeksą (kaip masyve):</li>
+</ol>
+<ul>
+<li>Jei indeksas už ribų (index &gt;= _size) - klaida</li>
+<li>Kitu atveju grąžina nuorodą į elementą (T&amp;), todėl galima elementą skaityti <em>(v[1])</em> ir keisti <em>(v[1] = 5)</em></li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+std::vector ir Vector klasės objektų užpildymo spartos analizė ir atminties perskirstymo palyginimas</h1>
+<p>Lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti <b>std::vector</b> ir <b><a class="el" href="class_vector.html">Vector</a></b> tipo konteineriai su failais, kuriuose buvo 10000, 100000, 1000000, 10000000 ir 100000000 elementų.</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Metodas  </th><th class="markdownTableHeadNone">Paskirtis  </th></tr>
+<th class="markdownTableHeadNone">Failų dydžiai  </th><th class="markdownTableHeadNone">vector  </th><th class="markdownTableHeadNone">Nuosava <a class="el" href="class_vector.html">Vector</a> klasė  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Default konstruktorius  </td><td class="markdownTableBodyNone">Automatiškai priskiria reikšmes  </td></tr>
+<td class="markdownTableBodyNone">10000  </td><td class="markdownTableBodyNone">0,0001042  </td><td class="markdownTableBodyNone">6,81333E-05  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Konstruktorius su parametrais  </td><td class="markdownTableBodyNone">Priskiria specifines reikšmes  </td></tr>
+<td class="markdownTableBodyNone">100000  </td><td class="markdownTableBodyNone">0,0004541  </td><td class="markdownTableBodyNone">0,0004279  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Getteriai  </td><td class="markdownTableBodyNone">Grąžina tam tikro vieno parametro reikšmę  </td></tr>
+<td class="markdownTableBodyNone">1000000  </td><td class="markdownTableBodyNone">0,003626267  </td><td class="markdownTableBodyNone">0,0032637  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Kopijavimo konstruktorius  </td><td class="markdownTableBodyNone">Nukopijuoja visas tam tikro objekto reikšmes  </td></tr>
+<td class="markdownTableBodyNone">10000000  </td><td class="markdownTableBodyNone">0,043559767  </td><td class="markdownTableBodyNone">0,043039633  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Kopijavimo priskyrimas  </td><td class="markdownTableBodyNone">Nukopijuoja visas tam tikro objekto reikšmes (skirtumas toks, kad jau yra sukurtas default objektas, kuriam priskiriamos kito objekto reikšmės pasitelkiant = ženklą)  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Move konstruktorius  </td><td class="markdownTableBodyNone">Perkelia visas vieno objekto reikšmes į kitą objektą ir ištrina pirmojo reikšmes  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Move priskyrimas  </td><td class="markdownTableBodyNone">Perkelia visas vieno objekto reikšmes į kitą objektą ir ištrina pirmojo reikšmes (skirtumas toks, jog jau yra sukurtas default objektas, kuriam priskiriamos kito objekto reikšmės pasitelkiant = ženklą)  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Destruktorius  </td><td class="markdownTableBodyNone">Ištrina objektui priskirtas reikšmes  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Įvesties operatorius  </td><td class="markdownTableBodyNone">Leidžia iš pasirinkto srauto nuskaityti vieno objekto duomenis  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Išvesties operatorius  </td><td class="markdownTableBodyNone">Leidžia į pasirinktą srautą įrašyti vieno objekto duomenis  </td></tr>
+<td class="markdownTableBodyNone">100000000  </td><td class="markdownTableBodyNone">0,368765333  </td><td class="markdownTableBodyNone">0,409501667  </td></tr>
 </table>
-<p>Perdengtas įvedimo operatorius operator&gt;&gt; turi nuskaityti duomenis iš srauto ir užpildyti objektą.</p>
-<p>Perdengtas išvesties operatorius operator&lt;&lt; turi gražiai suformatuoti studento informaciją į tekstinį srautą.</p>
-<p><img src="Screenshot 2026-04-24 015915.png" alt="alt text" class="inline"/></p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
-V1.5 versija</h1>
-<p>Sukurta bazinė klasė <b><a class="el" href="class_zmogus.html">Zmogus</a></b>, iš kurios išvesta klasė <b><a class="el" href="class_studentas.html">Studentas</a></b>.</p>
-<p>Klasė <b><a class="el" href="class_zmogus.html">Zmogus</a></b> yra abstrakti - tai reiškia, jog jos objektų kūrimas yra negalimas, galima kurti tik jos derived klasių objektus, šiuo atveju, <b><a class="el" href="class_studentas.html">Studentas</a></b> klasės objektus.</p>
-<p><img src="Screenshot 2026-04-25 222104.png" alt="alt text" class="inline"/></p>
-<p>Visi v1.2 versijoje realizuoti testai veikia su dabartine derived klase <b><a class="el" href="class_studentas.html">Studentas</a></b>.</p>
-<p><img src="Screenshot 2026-04-25 221321.png" alt="alt text" class="inline"/></p>
+<p>Kaip matome, su mažesnės apimties failais nuosava klasė <b><a class="el" href="class_vector.html">Vector</a></b> objektus užpildydavo greičiau.</p>
+<p>Užpildant 100000000 elementų vektorių, tiek <b>std::vector</b>, tiek <b><a class="el" href="class_vector.html">Vector</a></b> atmintį perskirstė 27 kartus.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
-V2.0 versija</h1>
-<p>Realizuoti pilnai veikiantys Unit (Catch) testai</p>
-<p><img src="Screenshot 2026-05-08 002220.png" alt="alt text" class="inline"/></p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
-Naudojimo instrukcijos</h1>
-<ol type="1">
-<li>Įsitikinkite, jog jūsų įrenginyje yra įdiegta CMake</li>
-</ol>
-<ul>
-<li>Atsidarykite Command Prompt arba PowerShell</li>
-<li>Įveskite: <b>cmake &ndash;version</b></li>
-<li>Jei terminalas parodo versiją, viskas gerai. Jei ne, reikia įsidiegti CMake</li>
-</ul>
-<ol type="1">
-<li>Raskite <b>run.bat</b> failą (jis turi būti pagrindiniame projekto kataloge)</li>
-<li>Paleiskite <b>run.bat</b> failą</li>
-</ol>
-<ul>
-<li><em>1 variantas:</em> dukart spustelėkite failą</li>
-<li><em>2 variantas:</em> atidarykite PowerShell arba Command Prompt, nueikite į projekto katalogą ir įveskite **.\run.bat** </li>
-</ul>
+std::vector ir Vector klasės objektų funkcijų spartos analizė</h1>
+<p>Kiekvienai lentelei imami 3 testų duomenys ir pateikiamas jų vidurkis, matuojamas sekundėmis. Testui atlikti buvo naudoti <b>std::vector</b> ir <b><a class="el" href="class_vector.html">Vector</a></b> tipo konteineriai.</p>
+<p><b>std::vector analizė</b></p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Failų dydžiai  </th><th class="markdownTableHeadNone">100000 dydžio failas  </th><th class="markdownTableHeadNone">1000000 dydžio failas  </th><th class="markdownTableHeadNone">10000000 dydžio failas  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Failo nuskaitymas  </td><td class="markdownTableBodyNone">0,234228667  </td><td class="markdownTableBodyNone">3,44333  </td><td class="markdownTableBodyNone">19,3182  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Rikiavimas  </td><td class="markdownTableBodyNone">0,127980667  </td><td class="markdownTableBodyNone">1,722416667  </td><td class="markdownTableBodyNone">21,453  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Skirstymas į 2 kategorijas  </td><td class="markdownTableBodyNone">0,019669367  </td><td class="markdownTableBodyNone">0,213469  </td><td class="markdownTableBodyNone">1,47654  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Spausdinimas  </td><td class="markdownTableBodyNone">0,310449333  </td><td class="markdownTableBodyNone">2,115636667  </td><td class="markdownTableBodyNone">29,9362  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Iš viso  </td><td class="markdownTableBodyNone">0,694103  </td><td class="markdownTableBodyNone">7,495836667  </td><td class="markdownTableBodyNone">72,1852  </td></tr>
+</table>
+<p><b><a class="el" href="class_vector.html">Vector</a> analizė</b></p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Failų dydžiai  </th><th class="markdownTableHeadNone">100000 dydžio failas  </th><th class="markdownTableHeadNone">1000000 dydžio failas  </th><th class="markdownTableHeadNone">10000000 dydžio failas  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Failo nuskaitymas  </td><td class="markdownTableBodyNone">0,247238  </td><td class="markdownTableBodyNone">3,25985  </td><td class="markdownTableBodyNone">18,28723333  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Rikiavimas  </td><td class="markdownTableBodyNone">0,122469667  </td><td class="markdownTableBodyNone">1,99058  </td><td class="markdownTableBodyNone">22,06856667  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Skirstymas į 2 kategorijas  </td><td class="markdownTableBodyNone">0,016863033  </td><td class="markdownTableBodyNone">0,185901333  </td><td class="markdownTableBodyNone">1,356126667  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Spausdinimas  </td><td class="markdownTableBodyNone">0,220026  </td><td class="markdownTableBodyNone">2,772513333  </td><td class="markdownTableBodyNone">23,42366667  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Iš viso  </td><td class="markdownTableBodyNone">0,608370667  </td><td class="markdownTableBodyNone">8,20978  </td><td class="markdownTableBodyNone">65,138  </td></tr>
+</table>
+<p>Kaip matome, nuosava klasė <b><a class="el" href="class_vector.html">Vector</a></b> dažniau veikdavo greičiau negu <b>std::vector</b>. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 <!-- start footer part -->
