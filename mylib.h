@@ -505,6 +505,25 @@ class Vector
             }
             _size=count;
         }
+        template <typename InputIt>
+        void assign(InputIt first, InputIt last)
+        {
+            size_t count = std::distance(first, last);
+            clear();
+            
+            if (count>_capacity)
+            {
+                delete[] data;
+                _capacity=count;
+                data=new T[_capacity];
+            }
+            
+            _size=0;
+            for (; first != last; ++first)
+            {
+                data[_size++]=*first;
+            }
+        }
         T& front()
         {
             return data[0];

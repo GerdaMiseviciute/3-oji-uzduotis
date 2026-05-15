@@ -1,13 +1,12 @@
 #include <iostream>
-#define CATCH_CONFIG_RUNNER
 #include "catch.hpp"
 #include "mylib.h"
-TEST_CASE("Default konstruktorius", "[Default] [konstruktorius]")
+TEST_CASE("Studento default konstruktorius", "[Studentas]")
 {
     Studentas stud;
     REQUIRE(stud==Studentas("Vardas", "Pavarde", { }, 0));
 }
-TEST_CASE("Konstruktorius su parametrais", "[Konstruktorius] [su] [parametrais]")
+TEST_CASE("Studento konstruktorius su parametrais", "[Studentas]")
 {
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
     REQUIRE(Stud==Studentas("Vardenis", "Pavardenis", {5, 8, 3}, 9));
@@ -20,27 +19,27 @@ TEST_CASE("Konstruktorius su parametrais", "[Konstruktorius] [su] [parametrais]"
 //         REQUIRE(s.Clear()==true);
 //     }
 // }
-TEST_CASE("Kopijavimo konstruktorius", "[Kopijavimo] [konstruktorius]")
+TEST_CASE("Studento kopijavimo konstruktorius", "[Studentas]")
 {
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
     Studentas stud(Stud);
     REQUIRE(stud==Stud);
 }
-TEST_CASE("Kopijavimo priskyrimas", "[Kopijavimo] [priskyrimas]")
+TEST_CASE("Studento kopijavimo priskyrimas", "[Studentas]")
 {
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
     Studentas stud;
     stud=Stud;
     REQUIRE(stud==Stud);
 }
-TEST_CASE("Move konstruktorius", "[Move] [konstruktorius]")
+TEST_CASE("Studento move konstruktorius", "[Studentas]")
 {
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
     Studentas stud(std::move(Stud));
     REQUIRE(stud==Studentas("Vardenis", "Pavardenis", {5, 8, 3}, 9));
     REQUIRE(Stud.Clear()==true);
 }
-TEST_CASE("Move priskyrimas", "[Move] [priskyrimas]")
+TEST_CASE("Studento move priskyrimas", "[Studentas]")
 {
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
     Studentas stud;
@@ -48,7 +47,7 @@ TEST_CASE("Move priskyrimas", "[Move] [priskyrimas]")
     REQUIRE(stud==Studentas("Vardenis", "Pavardenis", {5, 8, 3}, 9));
     REQUIRE(Stud.Clear()==true);
 }
-TEST_CASE("Ivesties metodas", "[Ivesties] [metodas]")
+TEST_CASE("Studento ivesties metodas", "[Studentas]")
 {
     std::istringstream in("Jonas Jonaitis 10 9 8 7");
     Studentas s;
@@ -57,7 +56,7 @@ TEST_CASE("Ivesties metodas", "[Ivesties] [metodas]")
     REQUIRE(s.getPavarde()=="Jonaitis");
     REQUIRE(s.getEgzaminas()==7);
 }
-TEST_CASE("Isvesties metodas", "[Isvesties] [metodas]")
+TEST_CASE("Studento isvesties metodas", "[Studentas]")
 {
     Studentas s1("Jonas", "Jonaitis", {10, 9, 8}, 7);
     std::ostringstream out;
@@ -65,7 +64,7 @@ TEST_CASE("Isvesties metodas", "[Isvesties] [metodas]")
     REQUIRE(out.str().find("Jonas") != string::npos);
     REQUIRE(out.str().find("Jonaitis") != string::npos);
 }
-TEST_CASE("Getteriai", "[Getteriai]")
+TEST_CASE("Studento getteriai", "[Studentas]")
 {
     Studentas Stud("Vardenis", "Pavardenis", {5, 8, 3}, 9);
     REQUIRE(Stud.getVardas()=="Vardenis");
@@ -73,11 +72,4 @@ TEST_CASE("Getteriai", "[Getteriai]")
     REQUIRE(Stud.getEgzaminas()==9);
     REQUIRE(Stud.getGalutinis()==Stud.Galutinis());
     REQUIRE(Stud.getGalutinis_mediana()==Stud.Galutinis_mediana());
-}
-
-void testuoti()
-{
-    int argc=1;
-    char* argv[]={(char*)"testai"};
-    Catch::Session().run(argc, argv);
 }

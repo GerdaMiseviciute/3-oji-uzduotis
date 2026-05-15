@@ -104,3 +104,16 @@ Realizuoti pilnai veikiantys Unit (Catch) testai
 3. Paleiskite **run.bat** failą
 - *1 variantas:* dukart spustelėkite failą
 - *2 variantas:* atidarykite PowerShell arba Command Prompt, nueikite į projekto katalogą ir įveskite **.\run.bat**
+
+
+## V3.0 versija
+
+2.
+ 
+| Failų dydžiai | vector | Nuosava Vector klasė |
+| -------- | -------- | -------- |
+| 10000 | 8,51667e-05 | 8,44667e-05 |
+| 100000 | 0,000546067 | 0,000375267 |
+| 1000000 | 0,003318633 | 0,0034509 |
+| 10000000 | 0,047739667 | 0,044714667 |
+| 100000000 | 0,342883333 | 0,406557333 |

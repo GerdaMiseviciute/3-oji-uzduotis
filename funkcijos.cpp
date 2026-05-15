@@ -71,7 +71,7 @@ bool maz_gal_vid(Studentas& A, Studentas& B)
 {
     return A.Galutinis()>B.Galutinis();
 }
-void rikiuoti(vector<Studentas>&studentai, char tvarka, string b)
+void rikiuoti(Vector<Studentas>&studentai, char tvarka, string b)
 {
     if(tvarka=='d')
     {
@@ -246,3 +246,21 @@ void testas_1(int n)
 //         cout<<"Isvesties metodas veikia"<<endl;
 //     else cout<<"Isvesties metodas neveikia"<<endl;
 // }
+void spartos_analize(unsigned int n)
+{
+    auto start = high_resolution_clock::now();
+    vector<int> v1;
+    for(unsigned int i=0; i<n; i++)
+        v1.push_back(i);
+    auto end = high_resolution_clock::now();
+    duration<double> laikas=end-start;
+    cout<<n<<" dydzio faila vector klasei uzpildyti uztruko "<<laikas.count()<<" s"<<endl;
+
+    start = high_resolution_clock::now();
+    Vector<int> v2;
+    for(unsigned int i=0; i<n; i++)
+        v2.push_back(i);
+    end = high_resolution_clock::now();
+    laikas=end-start;
+    cout<<n<<" dydzio faila nuosavai Vector klasei uzpildyti uztruko "<<laikas.count()<<" s"<<endl<<endl;
+}

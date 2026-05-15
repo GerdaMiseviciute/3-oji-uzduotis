@@ -236,6 +236,409 @@
 \DoxyCodeLine{\Hypertarget{mylib_8h_source_l00253}00253\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ (\doxymbox{\hyperlink{class_zmogus_aaea44664c236e2fadf022f3821862499}{getVardas}}().empty())\ \&\&\ (\doxymbox{\hyperlink{class_zmogus_a11ee9ac120fbb7d6a4e1f4da3a602b63}{getPavarde}}().empty())\ \&\&\ (pazymiai.empty())\ \&\&\ (egzaminas==0)\ \&\&\ (galutinis==0)\ \&\&\ (galutinis\_mediana==0);}
 \DoxyCodeLine{\Hypertarget{mylib_8h_source_l00254}00254\ \ \ \ \ \ \ \ \ \}}
 \DoxyCodeLine{\Hypertarget{mylib_8h_source_l00255}00255\ \};}
-\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00256}00256\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00256}00256\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00257}\doxymbox{\hyperlink{class_vector}{00257}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00258}00258\ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00259}00259\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00260}00260\ \ \ \ \ \ \ \ \ T*\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00261}00261\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \_size;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00262}00262\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \_capacity;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00263}00263\ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00264}00264\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ resize()}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00265}00265\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00266}00266\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ new\_capacity=(\_capacity==0)\ ?\ 1\ :\ \_capacity*2;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00267}00267\ \ \ \ \ \ \ \ \ \ \ \ \ T*\ new\_data=\textcolor{keyword}{new}\ T[new\_capacity];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00268}00268\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i=0;\ i<\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00269}00269\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00270}00270\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ new\_data[i]=data[i];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00271}00271\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00272}00272\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00273}00273\ \ \ \ \ \ \ \ \ \ \ \ \ data=new\_data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00274}00274\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=new\_capacity;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00275}00275\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00276}00276\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00277}\doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{00277}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}()\ :\ \_size\{0\},\ \_capacity\{0\},\ data\{nullptr\}\ \{\}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00278}\doxymbox{\hyperlink{class_vector_a0ff14d1086b57de25648717db35c5555}{00278}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a0ff14d1086b57de25648717db35c5555}{Vector}}(\textcolor{keywordtype}{int}\ s)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00279}00279\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00280}00280\ \ \ \ \ \ \ \ \ \ \ \ \ \_size=s;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00281}00281\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=s;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00282}00282\ \ \ \ \ \ \ \ \ \ \ \ \ data=\textcolor{keyword}{new}\ T[s];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00283}00283\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00284}\doxymbox{\hyperlink{class_vector_aa0bc466e7c4b1bf1a0919dc47e7ea8d5}{00284}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_aa0bc466e7c4b1bf1a0919dc47e7ea8d5}{Vector}}(\textcolor{keywordtype}{size\_t}\ s,\ T\ val)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00285}00285\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00286}00286\ \ \ \ \ \ \ \ \ \ \ \ \ \_size=s;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00287}00287\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=s;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00288}00288\ \ \ \ \ \ \ \ \ \ \ \ \ data=\textcolor{keyword}{new}\ T[s];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00289}00289\ \ \ \ \ \ \ \ \ \ \ \ \ std::fill\_n(data,\ s,\ val);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00290}00290\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00291}\doxymbox{\hyperlink{class_vector_afd524fac19e6d3d69db5198ffe2952b0}{00291}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_afd524fac19e6d3d69db5198ffe2952b0}{\string~Vector}}()}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00292}00292\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00293}00293\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00294}00294\ \ \ \ \ \ \ \ \ \ \ \ \ \_size=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00295}00295\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00296}00296\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00297}\doxymbox{\hyperlink{class_vector_a4415960a83615855ec32f8169f641786}{00297}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_a4415960a83615855ec32f8169f641786}{push\_back}}(\textcolor{keyword}{const}\ T\&\ value)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00298}00298\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00299}00299\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size>=\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00300}00300\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ resize();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00301}00301\ \ \ \ \ \ \ \ \ \ \ \ \ data[\_size]=value;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00302}00302\ \ \ \ \ \ \ \ \ \ \ \ \ \_size++;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00303}00303\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00304}\doxymbox{\hyperlink{class_vector_adcba035109febbe55cba2a25f8483ba6}{00304}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_adcba035109febbe55cba2a25f8483ba6}{pop\_back}}()}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00305}00305\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00306}00306\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00307}00307\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00308}00308\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size>0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00309}00309\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00310}00310\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_size-\/-\/;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00311}00311\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00312}00312\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Vektorius\ jau\ tuscias"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00313}00313\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00314}00314\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ std::out\_of\_range\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00315}00315\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00316}00316\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00317}00317\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00318}00318\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00319}00319\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00320}\doxymbox{\hyperlink{class_vector_afa0c4c5f0f2d2d7940180fbed0f46bc4}{00320}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_afa0c4c5f0f2d2d7940180fbed0f46bc4}{reserve}}(\textcolor{keywordtype}{size\_t}\ new\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00321}00321\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00322}00322\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(new\_capacity<=\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00323}00323\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00324}00324\ \ \ \ \ \ \ \ \ \ \ \ \ T*\ new\_data=\textcolor{keyword}{new}\ T[new\_capacity];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00325}00325\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=0;\ i<\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00326}00326\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00327}00327\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ new\_data[i]=data[i];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00328}00328\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00329}00329\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00330}00330\ \ \ \ \ \ \ \ \ \ \ \ \ data=new\_data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00331}00331\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=new\_capacity;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00332}00332\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00333}\doxymbox{\hyperlink{class_vector_af7c36a5e644567cde37ead98347a356d}{00333}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_af7c36a5e644567cde37ead98347a356d}{resize}}(\textcolor{keywordtype}{size\_t}\ new\_size,\ \textcolor{keyword}{const}\ T\&\ value=T())}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00334}00334\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00335}00335\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00336}00336\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00337}00337\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(new\_size>=0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00338}00338\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00339}00339\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(new\_size>\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00340}00340\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_afa0c4c5f0f2d2d7940180fbed0f46bc4}{reserve}}(std::max(new\_size,\ \_capacity*2));}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00341}00341\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(new\_size>\_size)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00342}00342\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00343}00343\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=\_size;\ i<new\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00344}00344\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ data[i]=value;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00345}00345\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00346}00346\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_size=new\_size;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00347}00347\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00348}00348\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::exception(\textcolor{stringliteral}{"{}Netinkamas\ dydis"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00349}00349\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00350}00350\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ std::exception\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00351}00351\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00352}00352\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00353}00353\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00354}00354\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00355}00355\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00356}\doxymbox{\hyperlink{class_vector_a32ad98b135472b0ebc5d6cb3ae5d0085}{00356}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_a32ad98b135472b0ebc5d6cb3ae5d0085}{clear}}()}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00357}00357\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00358}00358\ \ \ \ \ \ \ \ \ \ \ \ \ \_size=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00359}00359\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00360}00360\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00361}00361\ \ \ \ \ \ \ \ \ \ \ \ \ data=\textcolor{keyword}{nullptr};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00362}00362\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00363}\doxymbox{\hyperlink{class_vector_ad6454ce193263b8000d4c18cb0c3a0c8}{00363}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_ad6454ce193263b8000d4c18cb0c3a0c8}{shrink\_to\_fit}}()}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00364}00364\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00365}00365\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size==\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00366}00366\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00367}00367\ \ \ \ \ \ \ \ \ \ \ \ \ T*\ new\_data=\textcolor{keyword}{new}\ T[\_size];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00368}00368\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=0;\ i<\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00369}00369\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ new\_data[i]=data[i];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00370}00370\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00371}00371\ \ \ \ \ \ \ \ \ \ \ \ \ data=new\_data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00372}00372\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=\_size;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00373}00373\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00374}\doxymbox{\hyperlink{class_vector_ad450bd177d42f3057a397d23404add90}{00374}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_ad450bd177d42f3057a397d23404add90}{insert}}(T*\ pos,\ \textcolor{keyword}{const}\ T\&\ value)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00375}00375\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00376}00376\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00377}00377\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00378}00378\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00379}00379\ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00380}00380\ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00381}00381\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size>0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00382}00382\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00383}00383\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ index\ =\ pos\ -\/\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00384}00384\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout<<index<<endl;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00385}00385\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(index<=\_size)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00386}00386\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00387}00387\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size==\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00388}00388\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ resize();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00389}00389\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ pos\ =\ data\ +\ index;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00390}00390\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(T*\ p=data+\_size;\ p>pos;\ -\/-\/p)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00391}00391\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ *p=*(p-\/1);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00392}00392\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ *pos=value;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00393}00393\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_size++;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00394}00394\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00395}00395\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Indeksas\ uz\ vektoriaus\ ribu"{}});\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00396}00396\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00397}00397\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}(\_size==0\ \&\&\ pos==\doxymbox{\hyperlink{class_vector_a48330adb902d17d3fbed6e83fd58976f}{begin}}())}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00398}00398\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a4415960a83615855ec32f8169f641786}{push\_back}}(value);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00399}00399\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Netinkamas\ indeksas"{}});\ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00400}00400\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00401}00401\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}(\textcolor{keyword}{const}\ std::exception\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00402}00402\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00403}00403\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout<<e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00404}00404\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00405}00405\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00406}00406\ \ \ \ \ \ \ \ \ \}\ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00407}\doxymbox{\hyperlink{class_vector_ab468861c5e6b4e899846af0fc934dcad}{00407}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_ab468861c5e6b4e899846af0fc934dcad}{insert}}(T*\ pos,\ \textcolor{keywordtype}{int}\ count,\ \textcolor{keyword}{const}\ T\&\ value)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00408}00408\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00409}00409\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00410}00410\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00411}00411\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size>0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00412}00412\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00413}00413\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ index\ =\ pos\ -\/\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00414}00414\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(index<=\_size)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00415}00415\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00416}00416\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size+count>\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00417}00417\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_afa0c4c5f0f2d2d7940180fbed0f46bc4}{reserve}}(\_size+count);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00418}00418\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ pos\ =\ data\ +\ index;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00419}00419\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(T*\ p=data+\_size+count-\/1;\ p>pos;\ -\/-\/p)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00420}00420\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ *p=*(p-\/count);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00421}00421\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(T*\ p=pos;\ p<pos+count;\ p++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00422}00422\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00423}00423\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ *p=value;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00424}00424\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_size++;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00425}00425\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00426}00426\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00427}00427\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Indeksas\ uz\ vektoriaus\ ribu"{}});\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00428}00428\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00429}00429\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}(\_size==0\ \&\&\ pos==\doxymbox{\hyperlink{class_vector_a48330adb902d17d3fbed6e83fd58976f}{begin}}())}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00430}00430\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00431}00431\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i=0;\ i<count;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00432}00432\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a4415960a83615855ec32f8169f641786}{push\_back}}(value);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00433}00433\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00434}00434\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Netinkamas\ indeksas"{}});\ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00435}00435\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00436}00436\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00437}00437\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}(\textcolor{keyword}{const}\ std::exception\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00438}00438\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00439}00439\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout<<e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00440}00440\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00441}00441\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00442}00442\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00443}00443\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00444}00444\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00445}\doxymbox{\hyperlink{class_vector_ac62f12b460689277e54d80f356fd325f}{00445}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_ac62f12b460689277e54d80f356fd325f}{erase}}(T*\ pos)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00446}00446\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00447}00447\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00448}00448\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00449}00449\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(pos>=data\ \&\&\ pos<data+\_size\ \&\&\ !\doxymbox{\hyperlink{class_vector_ad688a8a0dfbd07ea63d838058a436f79}{empty}}())}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00450}00450\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00451}00451\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ index\ =\ pos\ -\/\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00452}00452\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=index;\ i<\_size-\/1;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00453}00453\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00454}00454\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ data[i]=data[i+1];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00455}00455\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00456}00456\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_size-\/-\/;\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00457}00457\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00458}00458\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Iteratorius\ uz\ vektoriaus\ ribu"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00459}00459\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00460}00460\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}(\textcolor{keyword}{const}\ std::exception\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00461}00461\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00462}00462\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout<<e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00463}00463\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00464}00464\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00465}00465\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00466}\doxymbox{\hyperlink{class_vector_abd3ca5ede584edfec161bc7c9ad5728d}{00466}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_abd3ca5ede584edfec161bc7c9ad5728d}{erase}}(T*\ pos1,\ T*\ pos2)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00467}00467\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00468}00468\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00469}00469\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00470}00470\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(pos1>=data\ \&\&\ pos2<=data+\_size)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00471}00471\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00472}00472\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ index1\ =\ pos1\ -\/\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00473}00473\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ index2\ =\ pos2\ -\/\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00474}00474\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(index1<=index2)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00475}00475\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00476}00476\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ count\ =\ pos2-\/pos1;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00477}00477\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=index1;\ i+count<\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00478}00478\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ data[i]=data[i+count];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00479}00479\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_size-\/=count;\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00480}00480\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00481}00481\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Netinkami\ iteratoriai"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00482}00482\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00483}00483\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Iteratoriai\ uz\ vektoriaus\ ribu"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00484}00484\ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00485}00485\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00486}00486\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}(\textcolor{keyword}{const}\ std::exception\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00487}00487\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00488}00488\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout<<e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00489}00489\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00490}00490\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00491}00491\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00492}00492\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00493}\doxymbox{\hyperlink{class_vector_ae8dfa135fec20c87550383b3ae20dff0}{00493}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_ae8dfa135fec20c87550383b3ae20dff0}{assign}}(\textcolor{keywordtype}{size\_t}\ count,\ \textcolor{keyword}{const}\ T\&\ value)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00494}00494\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00495}00495\ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a32ad98b135472b0ebc5d6cb3ae5d0085}{clear}}();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00496}00496\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(count>\_capacity)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00497}00497\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00498}00498\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00499}00499\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=count;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00500}00500\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ data=\textcolor{keyword}{new}\ T[\_capacity];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00501}00501\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00502}00502\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=0;\ i<count;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00503}00503\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00504}00504\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ data[i]=value;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00505}00505\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00506}00506\ \ \ \ \ \ \ \ \ \ \ \ \ \_size=count;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00507}00507\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00508}\doxymbox{\hyperlink{class_vector_a0061cc9127a9cbf541439121998a1fdd}{00508}}\ \ \ \ \ \ \ \ \ T\&\ \doxymbox{\hyperlink{class_vector_a0061cc9127a9cbf541439121998a1fdd}{front}}()}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00509}00509\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00510}00510\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[0];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00511}00511\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00512}\doxymbox{\hyperlink{class_vector_ae891494a5654af2db2a00d162c50985a}{00512}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T\&\ \doxymbox{\hyperlink{class_vector_ae891494a5654af2db2a00d162c50985a}{front}}()\textcolor{keyword}{\ const}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00513}00513\ \textcolor{keyword}{\ \ \ \ \ \ \ \ }\{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00514}00514\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[0];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00515}00515\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00516}\doxymbox{\hyperlink{class_vector_a6decf0bdeb6849bfcc151b2c514f639f}{00516}}\ \ \ \ \ \ \ \ \ T\&\ \doxymbox{\hyperlink{class_vector_a6decf0bdeb6849bfcc151b2c514f639f}{back}}()}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00517}00517\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00518}00518\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[\_size-\/1];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00519}00519\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00520}\doxymbox{\hyperlink{class_vector_ae2094e298cbe0394557b9213942a31d1}{00520}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T\&\ \doxymbox{\hyperlink{class_vector_ae2094e298cbe0394557b9213942a31d1}{back}}()\textcolor{keyword}{\ const}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00521}00521\ \textcolor{keyword}{\ \ \ \ \ \ \ \ }\{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00522}00522\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[\_size-\/1];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00523}00523\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00524}\doxymbox{\hyperlink{class_vector_a48330adb902d17d3fbed6e83fd58976f}{00524}}\ \ \ \ \ \ \ \ \ T*\ \doxymbox{\hyperlink{class_vector_a48330adb902d17d3fbed6e83fd58976f}{begin}}()\ \{\ \textcolor{keywordflow}{return}\ data;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00525}\doxymbox{\hyperlink{class_vector_a43e6d258af863820f74ac2134381b086}{00525}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T*\ \doxymbox{\hyperlink{class_vector_a43e6d258af863820f74ac2134381b086}{begin}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ data;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00526}\doxymbox{\hyperlink{class_vector_a0aec5a86319470f0178ee6740819fd49}{00526}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T*\ \doxymbox{\hyperlink{class_vector_a0aec5a86319470f0178ee6740819fd49}{cbegin}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ data;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00527}\doxymbox{\hyperlink{class_vector_aa8958aac9b8931d471cdd99428c2d535}{00527}}\ \ \ \ \ \ \ \ \ T*\ \doxymbox{\hyperlink{class_vector_aa8958aac9b8931d471cdd99428c2d535}{end}}()\ \{\ \textcolor{keywordflow}{return}\ data+\_size;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00528}\doxymbox{\hyperlink{class_vector_a69a6c13a449947d56543f022020de1f1}{00528}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T*\ \doxymbox{\hyperlink{class_vector_a69a6c13a449947d56543f022020de1f1}{end}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ data+\_size;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00529}\doxymbox{\hyperlink{class_vector_af3ed5edac9bb41b6cbf9e970828a05f6}{00529}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T*\ \doxymbox{\hyperlink{class_vector_af3ed5edac9bb41b6cbf9e970828a05f6}{cend}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ data+\_size;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00530}\doxymbox{\hyperlink{class_vector_a614448e9aca6f7d9e2c788e87ea142d7}{00530}}\ \ \ \ \ \ \ \ \ T*\ \doxymbox{\hyperlink{class_vector_a614448e9aca6f7d9e2c788e87ea142d7}{rbegin}}()\ \{\ \textcolor{keywordflow}{return}\ data+\_size-\/1;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00531}\doxymbox{\hyperlink{class_vector_ad87dc67b80d397aaa1dd38604e71d532}{00531}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T*\ \doxymbox{\hyperlink{class_vector_ad87dc67b80d397aaa1dd38604e71d532}{rbegin}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ data+\_size-\/1;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00532}\doxymbox{\hyperlink{class_vector_a8c9f1f9612dff2d18dde206b6d2d31e4}{00532}}\ \ \ \ \ \ \ \ \ T*\ \doxymbox{\hyperlink{class_vector_a8c9f1f9612dff2d18dde206b6d2d31e4}{rend}}()\ \{\ \textcolor{keywordflow}{return}\ data-\/1;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00533}\doxymbox{\hyperlink{class_vector_a26abfb98a83ba7ab64779c714e09c717}{00533}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T*\ \doxymbox{\hyperlink{class_vector_a26abfb98a83ba7ab64779c714e09c717}{rend}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ data-\/1;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00534}\doxymbox{\hyperlink{class_vector_a9b439586cd10cb45d002ca9d6e3db43c}{00534}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_vector_a9b439586cd10cb45d002ca9d6e3db43c}{size}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \_size;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00535}\doxymbox{\hyperlink{class_vector_a85c39fed5822d2a03a3250336039c933}{00535}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_vector_a85c39fed5822d2a03a3250336039c933}{capacity}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \_capacity;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00536}\doxymbox{\hyperlink{class_vector_a442b72c70b33b62d49c99845385bba51}{00536}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_vector_a442b72c70b33b62d49c99845385bba51}{max\_size}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ std::numeric\_limits<size\_t>::max()\ /\ \textcolor{keyword}{sizeof}(T);\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00537}\doxymbox{\hyperlink{class_vector_ad688a8a0dfbd07ea63d838058a436f79}{00537}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_vector_ad688a8a0dfbd07ea63d838058a436f79}{empty}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \_size==0;\ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00538}\doxymbox{\hyperlink{class_vector_a8b2f21f9d85fb087a91be0198f13298b}{00538}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_vector_a8b2f21f9d85fb087a91be0198f13298b}{operator==}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\ \&A)\textcolor{keyword}{\ const}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00539}00539\ \textcolor{keyword}{\ \ \ \ \ \ \ \ }\{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00540}00540\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\_size!=A.\_size)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00541}00541\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00542}00542\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i=0;\ i<\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00543}00543\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00544}00544\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(data[i]!=A.data[i])}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00545}00545\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00546}00546\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00547}00547\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00548}00548\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00549}\doxymbox{\hyperlink{class_vector_a30f33a5c9c7650dad5b605769e401830}{00549}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_vector_a30f33a5c9c7650dad5b605769e401830}{operator!=}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\ \&A)\textcolor{keyword}{\ const}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00550}00550\ \textcolor{keyword}{\ \ \ \ \ \ \ \ }\{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00551}00551\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ !(*\textcolor{keyword}{this}==A);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00552}00552\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00553}\doxymbox{\hyperlink{class_vector_a314b19cea6ad9ce76457e24ac8264bd8}{00553}}\ \ \ \ \ \ \ \ \ T\&\ \doxymbox{\hyperlink{class_vector_a314b19cea6ad9ce76457e24ac8264bd8}{operator[]}}(\textcolor{keywordtype}{size\_t}\ index)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00554}00554\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00555}00555\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00556}00556\ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00557}00557\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(index>=\_size\ ||\ index<0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00558}00558\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Indeksas\ uz\ vektoriaus\ ribu"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00559}00559\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00560}00560\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ std::out\_of\_range\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00561}00561\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00562}00562\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00563}00563\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00564}00564\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00565}00565\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[index];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00566}00566\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00567}\doxymbox{\hyperlink{class_vector_a63cc62738d6c877aed773260d1f5d925}{00567}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T\&\ \doxymbox{\hyperlink{class_vector_a63cc62738d6c877aed773260d1f5d925}{operator[]}}(\textcolor{keywordtype}{size\_t}\ index)\textcolor{keyword}{\ const}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00568}00568\ \textcolor{keyword}{\ \ \ \ \ \ \ \ }\{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00569}00569\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00570}00570\ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00571}00571\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(index>=\_size\ ||\ index<0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00572}00572\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Indeksas\ uz\ vektoriaus\ ribu"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00573}00573\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00574}00574\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ std::out\_of\_range\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00575}00575\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00576}00576\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00577}00577\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00578}00578\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00579}00579\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[index];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00580}00580\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00581}\doxymbox{\hyperlink{class_vector_a7495aa482571ad81f957802387770123}{00581}}\ \ \ \ \ \ \ \ \ T\&\ \doxymbox{\hyperlink{class_vector_a7495aa482571ad81f957802387770123}{at}}(\textcolor{keywordtype}{size\_t}\ index)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00582}00582\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00583}00583\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00584}00584\ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00585}00585\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(index>=\_size\ ||\ index<0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00586}00586\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Indeksas\ uz\ vektoriaus\ ribu"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00587}00587\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00588}00588\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ std::out\_of\_range\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00589}00589\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00590}00590\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00591}00591\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00592}00592\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00593}00593\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[index];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00594}00594\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00595}\doxymbox{\hyperlink{class_vector_a9258e84ecd3d5311a4652518cf9281fe}{00595}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ T\&\ \doxymbox{\hyperlink{class_vector_a9258e84ecd3d5311a4652518cf9281fe}{at}}(\textcolor{keywordtype}{size\_t}\ index)\textcolor{keyword}{\ const}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00596}00596\ \textcolor{keyword}{\ \ \ \ \ \ \ \ }\{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00597}00597\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00598}00598\ \ \ \ \ \ \ \ \ \ \ \ \ \{\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00599}00599\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(index>=\_size\ ||\ index<0)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00600}00600\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}Indeksas\ uz\ vektoriaus\ ribu"{}});}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00601}00601\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00602}00602\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ std::out\_of\_range\&\ e)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00603}00603\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00604}00604\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ cout\ <<\ e.what();}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00605}00605\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ exit(0);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00606}00606\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00607}00607\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ data[index];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00608}00608\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00609}\doxymbox{\hyperlink{class_vector_a9230b8f921709350a0b5499834fecdc6}{00609}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a9230b8f921709350a0b5499834fecdc6}{Vector}}(std::initializer\_list<T>il)\ :\ \_size\{static\_cast<size\_t>(il.\doxymbox{\hyperlink{class_vector_a9b439586cd10cb45d002ca9d6e3db43c}{size}}())\},\ \_capacity\{static\_cast<size\_t>(il.\doxymbox{\hyperlink{class_vector_a9b439586cd10cb45d002ca9d6e3db43c}{size}}())\},\ data\{new\ T[il.\doxymbox{\hyperlink{class_vector_a9b439586cd10cb45d002ca9d6e3db43c}{size}}()]\}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00610}00610\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00611}00611\ \ \ \ \ \ \ \ \ \ \ \ \ std::copy(il.begin(),\ il.end(),\ data);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00612}00612\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00613}\doxymbox{\hyperlink{class_vector_a83ed77764ab028ba5f5177a5926effa7}{00613}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a83ed77764ab028ba5f5177a5926effa7}{Vector}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\&\ v)\ :\ \_size\{v.\_size\},\ \_capacity\{v.\_capacity\},\ data\{new\ T[v.\_capacity]\}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00614}00614\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00615}00615\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=0;\ i<\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00616}00616\ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00617}00617\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ data[i]=v.data[i];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00618}00618\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00619}00619\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00620}\doxymbox{\hyperlink{class_vector_a330110c987662fdecd6dcd586abeb234}{00620}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\&\ \doxymbox{\hyperlink{class_vector_a330110c987662fdecd6dcd586abeb234}{operator=}}(\doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\ \&\ v)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00621}00621\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00622}00622\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\&v\ ==\ \textcolor{keyword}{this})}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00623}00623\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00624}00624\ \ \ \ \ \ \ \ \ \ \ \ \ T*\ p=\textcolor{keyword}{new}\ T[v.\_capacity];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00625}00625\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{size\_t}\ i=0;\ i<\_size;\ i++)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00626}00626\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ p[i]=v.data[i];}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00627}00627\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00628}00628\ \ \ \ \ \ \ \ \ \ \ \ \ data=p;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00629}00629\ \ \ \ \ \ \ \ \ \ \ \ \ \_size=v.\_size;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00630}00630\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=v.\_capacity;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00631}00631\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00632}00632\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00633}\doxymbox{\hyperlink{class_vector_a278998a66b1c2cc80497da843847e41c}{00633}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a278998a66b1c2cc80497da843847e41c}{Vector}}(\doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\&\&\ v)\ :\ \_size\{v.\_size\},\ \_capacity\{v.\_capacity\},\ data\{v.data\}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00634}00634\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00635}00635\ \ \ \ \ \ \ \ \ \ \ \ \ v.data=\textcolor{keyword}{nullptr};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00636}00636\ \ \ \ \ \ \ \ \ \ \ \ \ v.\_size=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00637}00637\ \ \ \ \ \ \ \ \ \ \ \ \ v.\_capacity=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00638}00638\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00639}\doxymbox{\hyperlink{class_vector_aee7a96a1e0b03f767e53f389450f12bc}{00639}}\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\&\ \doxymbox{\hyperlink{class_vector_aee7a96a1e0b03f767e53f389450f12bc}{operator=}}(\doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\&\&\ v)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00640}00640\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00641}00641\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(\&v\ ==\ \textcolor{keyword}{this})}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00642}00642\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00643}00643\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}\ []\ data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00644}00644\ \ \ \ \ \ \ \ \ \ \ \ \ data=v.data;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00645}00645\ \ \ \ \ \ \ \ \ \ \ \ \ \_size=v.\_size;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00646}00646\ \ \ \ \ \ \ \ \ \ \ \ \ \_capacity=v.\_capacity;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00647}00647\ \ \ \ \ \ \ \ \ \ \ \ \ v.data=\textcolor{keyword}{nullptr};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00648}00648\ \ \ \ \ \ \ \ \ \ \ \ \ v.\_size=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00649}00649\ \ \ \ \ \ \ \ \ \ \ \ \ v.\_capacity=0;}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00650}00650\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00651}00651\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00652}\doxymbox{\hyperlink{class_vector_afdbb8b5b0c8736f3020eff45b6643bc9}{00652}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_vector_afdbb8b5b0c8736f3020eff45b6643bc9}{swap}}(\doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\&\ a,\ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\&\ b)}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00653}00653\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00654}00654\ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_vector_a39d6069675db4ecfc1ab81d440da759a}{Vector}}\ temp\ \{\ std::move(a)\ \};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00655}00655\ \ \ \ \ \ \ \ \ \ \ \ \ a=std::move(b);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00656}00656\ \ \ \ \ \ \ \ \ \ \ \ \ b=std::move(temp);}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00657}00657\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00658}00658\ \};}
+\DoxyCodeLine{\Hypertarget{mylib_8h_source_l00659}00659\ \textcolor{preprocessor}{\#endif}}
 
 \end{DoxyCode}

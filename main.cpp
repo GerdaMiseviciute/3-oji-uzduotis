@@ -1,4 +1,19 @@
 #include "funkcijos.h"
+#define CATCH_CONFIG_RUNNER
+#include "catch.hpp"
+void testuoti_vektoriu()
+{
+    int argc=2;
+    char* argv[]={(char*)"testai", (char*)"[vector]"};
+    Catch::Session().run(argc, argv);
+}
+void testuoti()
+{
+    int argc=2;
+    char* argd[]={(char*)"testai", (char*)"[Studentas]"};
+    Catch::Session().run(argc, argd);
+}
+
 int main()
 {
     srand(static_cast<unsigned>(time(NULL)));
@@ -12,15 +27,17 @@ int main()
     cout<<"5. Programos testavimas 2 (generuotu failu apdorojimas)"<<endl;
     cout<<"6. Programos testavimas 3 (strategiju lyginimas)"<<endl;
     cout<<"7. Greiciausios strategijos spartos analize su skirtingais optimizavimo flag'ais"<<endl;
-    cout<<"8. Testuoti konstruktoriu, kopijavimo, perkelimo metodus"<<endl;
-    cout<<"9. Baigti darba"<<endl;
+    cout<<"8. Testuoti vector ir Vector uzpildymo sparta"<<endl;
+    cout<<"9. Testuoti Studento konstruktoriu, kopijavimo, perkelimo metodus"<<endl;
+    cout<<"10. Testuoti nuosavos Vector klasės funkcijas"<<endl;
+    cout<<"11. Baigti darba"<<endl;
     while(true)
     {
         try
         {
             cin>>choice;
-            if(cin.fail() || choice<1 || choice>9)
-                throw std::runtime_error("Iveskite skaiciu 1-9: ");
+            if(cin.fail() || choice<1 || choice>11)
+                throw std::runtime_error("Iveskite skaiciu 1-11: ");
 
             cin.ignore(1000, '\n');
             break;
@@ -36,7 +53,7 @@ int main()
     {
         case 1:
         {
-            vector<Studentas> studentai;
+            Vector<Studentas> studentai;
             vector_list_deque(studentai);
             break;
         }
@@ -63,7 +80,7 @@ int main()
         }
         case 5:
         {
-            vector<Studentas> studentai;
+            Vector<Studentas> studentai;
             list<Studentas> studentai1;
             deque<Studentas> studentai2;
             cout<<"1000 irasu failai:"<<endl;
@@ -109,7 +126,7 @@ int main()
         }
         case 6:
         {
-            vector<Studentas> studentai;
+            Vector<Studentas> studentai;
             list<Studentas> studentai1;
             deque<Studentas> studentai2;
             cout<<"1000 irasu failai:"<<endl;
@@ -156,17 +173,31 @@ int main()
         }
         case 7:
         {
-            vector<Studentas> studentai;
+            Vector<Studentas> studentai;
             dar_vienas_testas(studentai, 100000);
             dar_vienas_testas(studentai, 1000000);
             exit(0);
         }
         case 8:
         {
-            testuoti();
+            spartos_analize(10000);
+            spartos_analize(100000);
+            spartos_analize(1000000);
+            spartos_analize(10000000);
+            spartos_analize(100000000);
             exit(0);
         }
         case 9:
+        {
+            testuoti();
+            exit(0);
+        }
+        case 10:
+        {
+            testuoti_vektoriu();
+            exit(0);
+        }
+        case 11:
             exit(0);
     }
 
