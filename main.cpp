@@ -29,7 +29,7 @@ int main()
     cout<<"7. Greiciausios strategijos spartos analize su skirtingais optimizavimo flag'ais"<<endl;
     cout<<"8. Testuoti vector ir Vector uzpildymo sparta"<<endl;
     cout<<"9. Testuoti Studento konstruktoriu, kopijavimo, perkelimo metodus"<<endl;
-    cout<<"10. Testuoti nuosavos Vector klasės funkcijas"<<endl;
+    cout<<"10. Testuoti nuosavos Vector klases funkcijas"<<endl;
     cout<<"11. Baigti darba"<<endl;
     while(true)
     {

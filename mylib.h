@@ -303,19 +303,11 @@ class Vector
         }
         void pop_back()
         {
-            try
+            if(_size>0)
             {
-                if(_size>0)
-                {
-                    _size--;
-                }
-                else throw std::out_of_range("Vektorius jau tuscias");
+                _size--;
             }
-            catch (const std::out_of_range& e)
-            {
-                cout << e.what();
-                exit(0);
-            }
+            else throw std::out_of_range("Vektorius jau tuscias");
         }
         void reserve(size_t new_capacity)
         {
@@ -332,33 +324,23 @@ class Vector
         }
         void resize(size_t new_size, const T& value=T())
         {
-            try
+            if(new_size>=0)
             {
-                if(new_size>=0)
+                if(new_size>_capacity)
+                    reserve(std::max(new_size, _capacity*2));
+                if(new_size>_size)
                 {
-                    if(new_size>_capacity)
-                        reserve(std::max(new_size, _capacity*2));
-                    if(new_size>_size)
-                    {
-                        for(size_t i=_size; i<new_size; i++)
-                            data[i]=value;
-                    }
-                    _size=new_size;
+                    for(size_t i=_size; i<new_size; i++)
+                        data[i]=value;
                 }
-                else throw std::exception("Netinkamas dydis");
+                _size=new_size;
             }
-            catch (const std::exception& e)
-            {
-                cout << e.what();
-                exit(0);
-            }            
+            else throw std::exception("Netinkamas dydis");          
         }
         void clear()
         {
             _size=0;
             _capacity=0;
-            delete [] data;
-            data=nullptr;
         }
         void shrink_to_fit()
         {
@@ -373,122 +355,81 @@ class Vector
         }
         void insert(T* pos, const T& value)
         {
-            try
+            if(_size>0)
             {
-                
-
-
-                if(_size>0)
+                size_t index = pos - data;
+                if(index<=_size)
                 {
-                    size_t index = pos - data;
-                    cout<<index<<endl;
-                    if(index<=_size)
-                    {
-                        if(_size==_capacity)
-                            resize();
-                        pos = data + index;
-                        for(T* p=data+_size; p>pos; --p)
-                            *p=*(p-1);
-                        *pos=value;
-                        _size++;
-                    }
-                    else throw std::out_of_range("Indeksas uz vektoriaus ribu");    
+                    if(_size==_capacity)
+                        resize();
+                    pos = data + index;
+                    for(T* p=data+_size; p>pos; --p)
+                        *p=*(p-1);
+                    *pos=value;
+                    _size++;
                 }
-                else if(_size==0 && pos==begin())
-                    push_back(value);
-                else throw std::out_of_range("Netinkamas indeksas"); 
+                else throw std::out_of_range("Indeksas uz vektoriaus ribu");    
             }
-            catch(const std::exception& e)
-            {
-                cout<<e.what();
-                exit(0);
-            }
+            else if(_size==0 && pos==begin())
+                push_back(value);
+            else throw std::out_of_range("Netinkamas indeksas"); 
         } 
         void insert(T* pos, int count, const T& value)
         {
-            try
+            if(_size>0)
             {
-                if(_size>0)
+                size_t index = pos - data;
+                if(index<=_size)
                 {
-                    size_t index = pos - data;
-                    if(index<=_size)
+                    if(_size+count>_capacity)
+                        reserve(_size+count);
+                    pos = data + index;
+                    for(T* p=data+_size+count-1; p>pos; --p)
+                        *p=*(p-count);
+                    for(T* p=pos; p<pos+count; p++)
                     {
-                        if(_size+count>_capacity)
-                            reserve(_size+count);
-                        pos = data + index;
-                        for(T* p=data+_size+count-1; p>pos; --p)
-                            *p=*(p-count);
-                        for(T* p=pos; p<pos+count; p++)
-                        {
-                            *p=value;
-                            _size++;
-                        }    
-                    }
-                    else throw std::out_of_range("Indeksas uz vektoriaus ribu");    
+                        *p=value;
+                        _size++;
+                    }    
                 }
-                else if(_size==0 && pos==begin())
-                {
-                    for(int i=0; i<count; i++)
-                        push_back(value);
-                }
-                else throw std::out_of_range("Netinkamas indeksas"); 
-                
+                else throw std::out_of_range("Indeksas uz vektoriaus ribu");    
             }
-            catch(const std::exception& e)
+            else if(_size==0 && pos==begin())
             {
-                cout<<e.what();
-                exit(0);
+                for(int i=0; i<count; i++)
+                    push_back(value);
             }
-            
-            
+            else throw std::out_of_range("Netinkamas indeksas"); 
         }
         void erase(T* pos)
         {
-            try
+            if(pos>=data && pos<data+_size && !empty())
             {
-                if(pos>=data && pos<data+_size && !empty())
+                size_t index = pos - data;
+                for(size_t i=index; i<_size-1; i++)
                 {
-                    size_t index = pos - data;
-                    for(size_t i=index; i<_size-1; i++)
-                    {
-                        data[i]=data[i+1];
-                    }
-                    _size--;    
+                    data[i]=data[i+1];
                 }
-                else throw std::out_of_range("Iteratorius uz vektoriaus ribu");
+                _size--;    
             }
-            catch(const std::exception& e)
-            {
-                cout<<e.what();
-                exit(0);
-            }
+            else throw std::out_of_range("Iteratorius uz vektoriaus ribu");
         }
         void erase(T* pos1, T* pos2)
         {
-            try
+            if(pos1>=data && pos2<=data+_size)
             {
-                if(pos1>=data && pos2<=data+_size)
+                size_t index1 = pos1 - data;
+                size_t index2 = pos2 - data;
+                if(index1<=index2)
                 {
-                    size_t index1 = pos1 - data;
-                    size_t index2 = pos2 - data;
-                    if(index1<=index2)
-                    {
-                        size_t count = pos2-pos1;
-                        for(size_t i=index1; i+count<_size; i++)
-                            data[i]=data[i+count];
-                        _size-=count;    
-                    }
-                    else throw std::out_of_range("Netinkami iteratoriai");
+                    size_t count = pos2-pos1;
+                    for(size_t i=index1; i+count<_size; i++)
+                        data[i]=data[i+count];
+                    _size-=count;    
                 }
-                else throw std::out_of_range("Iteratoriai uz vektoriaus ribu");
-
+                else throw std::out_of_range("Netinkami iteratoriai");
             }
-            catch(const std::exception& e)
-            {
-                cout<<e.what();
-                exit(0);
-            }
-            
+            else throw std::out_of_range("Iteratoriai uz vektoriaus ribu");
         }
         void assign(size_t count, const T& value)
         {
@@ -505,8 +446,7 @@ class Vector
             }
             _size=count;
         }
-        template <typename InputIt>
-        void assign(InputIt first, InputIt last)
+        void assign(T* first, T* last)
         {
             size_t count = std::distance(first, last);
             clear();
@@ -517,7 +457,6 @@ class Vector
                 _capacity=count;
                 data=new T[_capacity];
             }
-            
             _size=0;
             for (; first != last; ++first)
             {
@@ -571,58 +510,26 @@ class Vector
         }
         T& operator[](size_t index)
         {
-            try
-            {    
-                if(index>=_size || index<0)
-                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
-            }
-            catch (const std::out_of_range& e)
-            {
-                cout << e.what();
-                exit(0);
-            }
+            if(index>=_size || index<0)
+                throw std::out_of_range("Indeksas uz vektoriaus ribu");
             return data[index];
         }
         const T& operator[](size_t index) const
         {
-            try
-            {    
-                if(index>=_size || index<0)
-                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
-            }
-            catch (const std::out_of_range& e)
-            {
-                cout << e.what();
-                exit(0);
-            }
+            if(index>=_size || index<0)
+                throw std::out_of_range("Indeksas uz vektoriaus ribu");
             return data[index];
         }
         T& at(size_t index)
-        {
-            try
-            {    
-                if(index>=_size || index<0)
-                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
-            }
-            catch (const std::out_of_range& e)
-            {
-                cout << e.what();
-                exit(0);
-            }
+        { 
+            if(index>=_size || index<0)
+                throw std::out_of_range("Indeksas uz vektoriaus ribu");
             return data[index];
         }
         const T& at(size_t index) const
         {
-            try
-            {    
-                if(index>=_size || index<0)
-                    throw std::out_of_range("Indeksas uz vektoriaus ribu");
-            }
-            catch (const std::out_of_range& e)
-            {
-                cout << e.what();
-                exit(0);
-            }
+            if(index>=_size || index<0)
+                throw std::out_of_range("Indeksas uz vektoriaus ribu");
             return data[index];
         }
         Vector(std::initializer_list<T>il) : _size{static_cast<size_t>(il.size())}, _capacity{static_cast<size_t>(il.size())}, data{new T[il.size()]}
@@ -641,7 +548,7 @@ class Vector
             if(&v == this)
                 return *this;
             T* p=new T[v._capacity];
-            for(size_t i=0; i<_size; i++)
+            for(size_t i=0; i<v._size; i++)
                 p[i]=v.data[i];
             delete [] data;
             data=p;
@@ -668,11 +575,13 @@ class Vector
             v._capacity=0;
             return *this;
         }
-        void swap(Vector& a, Vector& b)
-        {
-            Vector temp { std::move(a) };
-            a=std::move(b);
-            b=std::move(temp);
-        }
+        
 };
+template <typename T>
+void swap(Vector<T>& a, Vector<T>& b)
+{
+    Vector temp { std::move(a) };
+    a=std::move(b);
+    b=std::move(temp);
+}
 #endif
