@@ -3,6 +3,7 @@
 !CMakeLists.txt
 
 *.exe
+!setup.exe
 
 .vscode/
 *.code-workspace

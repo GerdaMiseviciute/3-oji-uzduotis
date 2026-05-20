@@ -77,7 +77,7 @@ int main()
             testas_1(100000);
             testas_1(1000000);
             testas_1(10000000);
-            exit(0);
+            break;
         }
         case 5:
         {
@@ -123,7 +123,7 @@ int main()
             testas_2(studentai1, 10000000);
             cout<<"Deque testas:"<<endl;
             testas_2(studentai2, 10000000);
-            exit(0);
+            break;
         }
         case 6:
         {
@@ -177,7 +177,7 @@ int main()
             Vector<Studentas> studentai;
             dar_vienas_testas(studentai, 100000);
             dar_vienas_testas(studentai, 1000000);
-            exit(0);
+            break;
         }
         case 8:
         {
@@ -187,7 +187,7 @@ int main()
             spartos_analize(10000000);
             spartos_analize(100000000);
             atminties_perskirstymai();
-            exit(0);
+            break;
         }
         case 9:
         {
@@ -210,22 +210,22 @@ int main()
             dar_vienas_testas(studentai, 10000000);
             cout<<"--Vector--"<<endl;
             dar_vienas_testas(studentai1, 10000000);
-            exit(0);
+            break;
         }
         case 10:
         {
             testuoti();
-            exit(0);
+            break;
         }
         case 11:
         {
             testuoti_vektoriu();
-            exit(0);
+            break;
         }
-        
         case 12:
             exit(0);
     }
+    std::cin.get();
 
     return 0;
 }

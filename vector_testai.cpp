@@ -110,7 +110,7 @@ TEST_CASE("Konstruktoriai ir rule of five", "[vector]")
         REQUIRE(a.size()==3);
         REQUIRE(a.capacity()==3);
         for(int i=0; i<a.size(); i++)
-            a[i]==v[i+1];
+            REQUIRE(a[i]==v[i+1]);
     }
 }
 
